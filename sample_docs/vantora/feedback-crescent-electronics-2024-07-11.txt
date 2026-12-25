@@ -1,0 +1,27 @@
+Customer feedback: Crescent Electronics
+Type: customer feedback
+From: Usman Tariq, Operations Manager
+Date: 11 July 2024
+Department: Operations
+Ref: VL-OPS-2024-0441
+
+To: Imran <imran@crescent-electronics.example>
+Cc: Hina Qureshi <hina.qureshi@vantora.example>
+Subject: RE: Customer feedback: Crescent Electronics
+Sent: Thursday 11 July 2024 10:07
+
+Team,
+
+I am sorry for the trouble. I have asked the vendor for a root cause and will call you tomorrow with a credit proposal.
+
+Regards,
+Usman Tariq
+Operations Manager, Vantora Logistics
+Ext. 244 | usman.tariq@vantora.example
+
+-----Original Message-----
+From: Imran (Crescent Electronics)
+Sent: Wednesday 10 July 2024 13:12
+Subject: RE: Customer feedback: Crescent Electronics
+
+> Our shipment of 222 cartons arrived 4 days late and two pallets were damaged. We missed a retail deadline because of this. Please explain what happened and what you will do about it.

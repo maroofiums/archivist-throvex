@@ -1,0 +1,28 @@
+Incident report: VPN outage for remote staff
+Type: incident
+From: Omar Siddiqui, IT Manager
+Date: 17 November 2025
+Department: IT
+Ref: VL-ITS-2025-0151
+
+Incident lead: Omar Siddiqui
+Severity: Low
+
+1. What happened
+Remote staff could not connect to the ERP.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 07:15 | Issue first reported  |
+| 07:50 | Response team engaged |
+| 09:10 | Service restored      |
+
+3. Impact
+6 deliveries were delayed and 0 customers were contacted.
+
+4. Root cause
+Expired VPN certificate.
+
+5. Follow-up
+Certificate expiry alerts set 30 days ahead.

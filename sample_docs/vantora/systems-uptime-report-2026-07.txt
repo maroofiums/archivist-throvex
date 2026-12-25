@@ -1,0 +1,23 @@
+Systems uptime report, July 2026
+Type: report
+From: Hina Qureshi, Operations Director
+Date: 6 July 2026
+Department: Operations
+Ref: VL-OPS-2026-0291
+
+Prepared by: Hina Qureshi
+Period: July 2026
+
+1. Summary
+Deliveries completed: 9,521. On-time rate: 95 percent. Cost per delivery: PKR 682. One vehicle breakdown caused a two-day delay.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 9,521      | 12,402     |
+| On-time rate            | 95%        | 90%        |
+| Cost per delivery (PKR) | 682        | 662        |
+| Customer complaints     | 15         | 36         |
+
+3. Outlook
+We expect volumes to rise ahead of the holiday season.

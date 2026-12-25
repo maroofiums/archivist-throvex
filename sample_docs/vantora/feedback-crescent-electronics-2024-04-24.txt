@@ -1,0 +1,27 @@
+Customer feedback: Crescent Electronics
+Type: customer feedback
+From: Kamran Shah, Fleet Supervisor
+Date: 24 April 2024
+Department: Operations
+Ref: VL-OPS-2024-0567
+
+To: Hira <hira@crescent-electronics.example>
+Cc: Hina Qureshi <hina.qureshi@vantora.example>
+Subject: RE: Customer feedback: Crescent Electronics
+Sent: Wednesday 24 April 2024 17:00
+
+Salam all,
+
+I am sorry for the trouble. I have asked the vendor for a root cause and will call you tomorrow with a credit proposal.
+
+Thanks,
+Kamran Shah
+Fleet Supervisor, Vantora Logistics
+Ext. 250 | kamran.shah@vantora.example
+
+-----Original Message-----
+From: Hira (Crescent Electronics)
+Sent: Tuesday 23 April 2024 12:00
+Subject: RE: Customer feedback: Crescent Electronics
+
+> We have not been able to track order 27294 for three days. Your support line was unhelpful. Can someone senior call me?

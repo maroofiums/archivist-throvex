@@ -1,0 +1,28 @@
+Emergency purchase request: forklift battery
+Type: email
+From: Omar Siddiqui, IT Manager
+Date: 7 May 2024
+Department: IT
+Ref: VL-ITS-2024-0178
+
+To: Danish Khan <danish.khan@vantora.example>
+Subject: RE: Emergency purchase request: forklift battery
+Sent: Tuesday 7 May 2024 16:00
+
+Hi all,
+
+Approved under the Emergency Purchase Policy by Omar Siddiqui; justification will be filed within two working days.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 275 | omar.siddiqui@vantora.example
+
+-----Original Message-----
+From: Danish Khan
+Sent: Monday 6 May 2024 10:44
+Subject: Emergency purchase request: forklift battery
+
+> We need forklift battery urgently, estimated at PKR 85,000.
+>
+> The current one failed this morning and trucks are standing. Quote attached (valid 5 days). Cost centre: ITS-450.

@@ -1,0 +1,33 @@
+IT meeting notes, 13 March 2024
+Type: meeting note
+From: Omar Siddiqui, IT Manager
+Date: 13 March 2024
+Department: IT
+Ref: VL-ITS-2024-0362
+
+Date: Wednesday 13 March 2024, 09:30
+Location: Teams
+Present: Omar Siddiqui, Kamran Shah, Mehwish Ali, Danish Khan
+Apologies: Sara Malik, Hina Qureshi
+Minutes: Omar Siddiqui
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Warehouse scanners are due for replacement before peak season. The group agreed to monitor.
+
+3. Open issues
+Phishing simulation: 9 percent of staff clicked; refresher training is planned. The group agreed to monitor.
+
+4. Planning
+Uptime was 99.13 percent. The only outage was a 40 minute VPN issue. Hina asked for a follow-up next month.
+
+Action items
+| Action                 | Owner         | Due      |
+|------------------------|---------------|----------|
+| Share the revised plan | Omar Siddiqui | 20 March |
+| Draft the SOP          | Danish Khan   | 20 March |
+
+AOB: none.
+Next meeting: 10 April 2024.

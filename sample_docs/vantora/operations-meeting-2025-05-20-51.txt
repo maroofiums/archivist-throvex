@@ -1,0 +1,41 @@
+Operations meeting notes, 20 May 2025
+Type: meeting note
+From: Hina Qureshi, Operations Director
+Date: 20 May 2025
+Department: Operations
+Ref: VL-OPS-2025-0915
+
+Date: Tuesday 20 May 2025, 11:00
+Location: Boardroom 2
+Present: Hina Qureshi, Bilal Ahmed, Danish Khan
+Apologies: Sara Malik, Hina Qureshi
+Minutes: Hina Qureshi
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Overtime hours are above plan and need a hiring answer. The group agreed to monitor.
+
+3. Open issues
+Fleet availability stood at 13 percent. Three trucks are waiting for spare parts. The group agreed to monitor.
+
+4. Planning
+Volumes were up about 4 percent on last month, mostly on the Lahore lane. No objections.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Rotate drivers every six weeks between lanes
+Decision owner: Hina Qureshi
+Reason: Reduces fatigue incidents on the Lahore run.
+
+Action items
+| Action                   | Owner        | Due     |
+|--------------------------|--------------|---------|
+| Update the tracker       | Danish Khan  | 27 May  |
+| Send the vendor reminder | Hina Qureshi | 10 June |
+| Share the revised plan   | Bilal Ahmed  | 27 May  |
+
+AOB: none.
+Next meeting: 17 June 2025.

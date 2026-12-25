@@ -1,0 +1,40 @@
+Procurement meeting notes, 17 July 2023
+Type: meeting note
+From: Sara Malik, Head of Procurement
+Date: 17 July 2023
+Department: Procurement
+Ref: VL-PRO-2023-0982
+
+Date: Monday 17 July 2023, 10:00
+Location: Meeting Room 3
+Present: Sara Malik, Bilal Ahmed, Kamran Shah, Omar Siddiqui, Nadia Hussain
+Apologies: Sara Malik, Hina Qureshi
+Minutes: Sara Malik
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+The shared vendor folder is still missing three signed contracts. Noted for the next meeting.
+
+3. Open issues
+Quotes for pallet wrap came in 12 percent higher than last year. The group agreed to monitor.
+
+4. Planning
+Vendor scores were published on time this month. The group agreed to monitor.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Keep two approved carriers per lane
+Decision owner: Sara Malik
+Reason: Avoids single-vendor dependency.
+
+Action items
+| Action                   | Owner         | Due     |
+|--------------------------|---------------|---------|
+| Share the revised plan   | Bilal Ahmed   | 31 July |
+| Send the vendor reminder | Omar Siddiqui | 31 July |
+
+AOB: Reminder to submit leave plans for the holiday season.
+Next meeting: 14 August 2023.

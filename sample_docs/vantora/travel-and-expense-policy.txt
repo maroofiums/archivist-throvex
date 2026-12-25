@@ -1,0 +1,28 @@
+Travel and Expense Policy
+Type: policy
+From: Bilal Ahmed, Finance Lead
+Date: 13 March 2023
+Department: Finance
+Ref: VL-FIN-2023-0680
+
+Owner: Bilal Ahmed
+Applies to: all employees
+
+1. Purpose
+This policy sets out the company's rules on travel and expense.
+
+2. Policy
+2.1 Expenses are reimbursed with receipts submitted within 30 days.
+2.2 Domestic flights are economy class; hotels are capped at PKR 18,000 per night.
+2.3 Cash advances above PKR 50,000 need the Finance Lead's approval.
+
+3. Exceptions
+Exceptions need written approval from the department head and HR.
+
+Version history
+| Version | Date            | Change                 |
+|---------|-----------------|------------------------|
+| v1      | 27 October 2020 | Initial version        |
+| v2      | 13 March 2023   | Reviewed and clarified |
+
+Last reviewed 13 March 2023.

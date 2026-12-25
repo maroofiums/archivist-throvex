@@ -1,0 +1,33 @@
+Operations meeting notes, 14 August 2024
+Type: meeting note
+From: Usman Tariq, Operations Manager
+Date: 14 August 2024
+Department: Operations
+Ref: VL-OPS-2024-0865
+
+Date: Wednesday 14 August 2024, 15:00
+Location: Teams
+Present: Usman Tariq, Danish Khan, Omar Siddiqui, Hina Qureshi
+Apologies: Sara Malik, Usman Tariq
+Minutes: Usman Tariq
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Two shipments were delayed by port congestion; customers were informed same day. Hina asked for a follow-up next month.
+
+3. Open issues
+Overtime hours are above plan and need a hiring answer. Hina asked for a follow-up next month.
+
+4. Planning
+Fleet availability stood at 12 percent. Three trucks are waiting for spare parts. Noted for the next meeting.
+
+Action items
+| Action                 | Owner         | Due         |
+|------------------------|---------------|-------------|
+| Update the tracker     | Omar Siddiqui | 4 September |
+| Share the revised plan | Omar Siddiqui | 4 September |
+
+AOB: Fire drill planned next month.
+Next meeting: 11 September 2024.

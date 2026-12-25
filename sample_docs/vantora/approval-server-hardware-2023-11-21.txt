@@ -1,0 +1,28 @@
+Emergency purchase request: server hardware
+Type: email
+From: Bilal Ahmed, Finance Lead
+Date: 22 November 2023
+Department: Operations
+Ref: VL-OPS-2023-0848
+
+To: Kamran Shah <kamran.shah@vantora.example>
+Subject: RE: Emergency purchase request: server hardware
+Sent: Wednesday 22 November 2023 15:44
+
+Hi team,
+
+This is above PKR 500,000, so it needs the Finance Lead. Bilal Ahmed approved it on 22 November 2023 after checking the quote.
+
+Regards,
+Bilal Ahmed
+Finance Lead, Vantora Logistics
+Ext. 200 | bilal.ahmed@vantora.example
+
+-----Original Message-----
+From: Kamran Shah
+Sent: Tuesday 21 November 2023 08:18
+Subject: Emergency purchase request: server hardware
+
+> We need server hardware urgently, estimated at PKR 650,000.
+>
+> The vendor says lead time doubles after this week. Quote attached (valid 5 days). Cost centre: OPS-306.

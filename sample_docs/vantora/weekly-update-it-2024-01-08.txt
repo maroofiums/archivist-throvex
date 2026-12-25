@@ -1,0 +1,31 @@
+Weekly update: IT, week ending 8 January 2024
+Type: weekly update
+From: Omar Siddiqui, IT Manager
+Date: 8 January 2024
+Department: IT
+Ref: VL-ITS-2024-0716
+
+To: Omar Siddiqui <omar.siddiqui@vantora.example>
+Subject: Weekly update: IT, week ending 8 January 2024
+Sent: Monday 8 January 2024 09:18
+
+Hi all,
+
+Quick update for the week ending 8 January 2024.
+
+This week:
+- Uptime was 99.9 percent. The only outage was a 40 minute VPN issue.
+- The ERP tracking module still shows duplicate shipments in rare cases.
+
+Next week:
+- Follow up on open vendor invoices
+- Meet the audit team
+
+Blockers: waiting on a quote.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 286 | omar.siddiqui@vantora.example
+
+This message and any attachments are confidential and intended only for the addressee. If you have received it in error, please notify the sender and delete it.

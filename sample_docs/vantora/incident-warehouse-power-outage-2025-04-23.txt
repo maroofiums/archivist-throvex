@@ -1,0 +1,28 @@
+Incident report: Warehouse power outage
+Type: incident
+From: Hina Qureshi, Operations Director
+Date: 23 April 2025
+Department: Operations
+Ref: VL-OPS-2025-0367
+
+Incident lead: Hina Qureshi
+Severity: High
+
+1. What happened
+The Korangi warehouse lost mains power; the generator failed to start.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 14:15 | Issue first reported  |
+| 14:45 | Response team engaged |
+| 16:30 | Service restored      |
+
+3. Impact
+6 deliveries were delayed and 2 customers were contacted.
+
+4. Root cause
+Generator battery had not been replaced.
+
+5. Follow-up
+Monthly generator test added to the facilities checklist.

@@ -1,0 +1,19 @@
+Parking arrangements at Head Office
+Type: email
+From: Nadia Hussain, HR Manager
+Date: 31 January 2023
+Department: HR
+Ref: VL-HRM-2023-0142
+
+To: All staff <all@vantora.example>
+Subject: Parking arrangements at Head Office
+Sent: Tuesday 31 January 2023 08:44
+
+Dear colleagues,
+
+From 10 February 2023, visitor parking moves to the rear lot. Staff should display the new permit; permits are available from HR.
+
+Warm regards,
+Nadia Hussain
+HR Manager, Vantora Logistics
+Ext. 268 | nadia.hussain@vantora.example

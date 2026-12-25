@@ -1,0 +1,23 @@
+Introduction: Nadia Hussain
+Type: email
+From: Nadia Hussain, HR Manager
+Date: 1 January 2020
+Department: HR
+Ref: VL-HRM-2020-0975
+
+To: All staff <all@vantora.example>
+Subject: Introduction: Nadia Hussain
+Sent: Wednesday 1 January 2020 11:07
+
+Dear colleagues,
+
+I joined the HR team today as HR Manager and wanted to say hello.
+
+Joined: 1 January 2020
+
+I will be working with Nadia Hussain on the hr priorities for the year. Please stop by and say hi.
+
+Warm regards,
+Nadia Hussain
+HR Manager, Vantora Logistics
+Ext. 248 | nadia.hussain@vantora.example

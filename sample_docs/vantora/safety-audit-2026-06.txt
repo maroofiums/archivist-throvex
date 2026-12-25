@@ -1,0 +1,23 @@
+Safety audit, June 2026
+Type: report
+From: Hina Qureshi, Operations Director
+Date: 22 June 2026
+Department: Operations
+Ref: VL-OPS-2026-0977
+
+Prepared by: Hina Qureshi
+Period: June 2026
+
+1. Summary
+Deliveries completed: 12,452. On-time rate: 96 percent. Cost per delivery: PKR 640. A power cut stopped the warehouse for 3 hours.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 12,452     | 13,356     |
+| On-time rate            | 96%        | 90%        |
+| Cost per delivery (PKR) | 640        | 613        |
+| Customer complaints     | 30         | 19         |
+
+3. Outlook
+No change is expected next month.

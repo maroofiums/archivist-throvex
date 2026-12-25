@@ -1,0 +1,21 @@
+Scheduled system maintenance
+Type: email
+From: Danish Khan, Systems Engineer
+Date: 16 December 2024
+Department: IT
+Ref: VL-ITS-2024-0806
+
+To: All staff <all@vantora.example>
+Subject: Scheduled system maintenance
+Sent: Monday 16 December 2024 12:52
+
+Hi,
+
+The ERP will be unavailable on 6 January 2025 between 22:00 and 02:00 for maintenance. Please complete any approvals before 18:00.
+
+Thanks,
+Danish Khan
+Systems Engineer, Vantora Logistics
+Ext. 238 | danish.khan@vantora.example
+
+This message and any attachments are confidential and intended only for the addressee. If you have received it in error, please notify the sender and delete it.

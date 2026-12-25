@@ -1,0 +1,28 @@
+Information Security Policy
+Type: policy
+From: Danish Khan, Systems Engineer
+Date: 20 June 2025
+Department: IT
+Ref: VL-ITS-2025-0771
+
+Owner: Omar Siddiqui
+Applies to: all employees
+
+1. Purpose
+This policy sets out the company's rules on information security.
+
+2. Policy
+2.1 Passwords must be at least 12 characters and protected by multi-factor authentication.
+2.2 Lost devices must be reported within 2 hours.
+2.3 Company data may not be stored on personal cloud accounts.
+
+3. Exceptions
+Exceptions need written approval from the department head and HR.
+
+Version history
+| Version | Date            | Change                 |
+|---------|-----------------|------------------------|
+| v1      | 29 January 2024 | Initial version        |
+| v2      | 20 June 2025    | Reviewed and clarified |
+
+Last reviewed 20 June 2025.

@@ -1,0 +1,28 @@
+Emergency purchase request: generator repair
+Type: email
+From: Bilal Ahmed, Finance Lead
+Date: 6 February 2024
+Department: Procurement
+Ref: VL-PRO-2024-0725
+
+To: Sara Malik <sara.malik@vantora.example>
+Subject: RE: Emergency purchase request: generator repair
+Sent: Tuesday 6 February 2024 14:52
+
+Hi team,
+
+This is above PKR 500,000, so it needs the Finance Lead. Bilal Ahmed approved it on 6 February 2024 after checking the quote.
+
+Regards,
+Bilal Ahmed
+Finance Lead, Vantora Logistics
+Ext. 272 | bilal.ahmed@vantora.example
+
+-----Original Message-----
+From: Sara Malik
+Sent: Monday 5 February 2024 15:12
+Subject: Emergency purchase request: generator repair
+
+> We need generator repair urgently, estimated at PKR 650,000.
+>
+> The current one failed this morning and trucks are standing. Quote attached (valid 5 days). Cost centre: PRO-181.

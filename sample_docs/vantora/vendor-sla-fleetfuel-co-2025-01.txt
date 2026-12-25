@@ -1,0 +1,28 @@
+Monthly vendor SLA report: FleetFuel Co, January 2025
+Type: report
+From: Sara Malik, Head of Procurement
+Date: 13 January 2025
+Department: Procurement
+Ref: VL-PRO-2025-0903
+
+Vendor: FleetFuel Co
+Period: January 2025
+Prepared by: Sara Malik
+
+1. Headline
+On-time delivery for FleetFuel Co was 96 percent against a 95 percent target. Damage rate was 0.8 percent and average response time to issues was 11 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes            |
+|--------|---------|-----------|------------------|
+| Week 1 | 98%     | 65        | driver shortage  |
+| Week 2 | 92%     | 62        | 1 late customs   |
+| Week 3 | 94%     | 62        | driver shortage  |
+| Week 4 | 94%     | 60        | 1 damaged pallet |
+
+3. Comments
+Communication was good and the account manager joined the weekly call.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

@@ -1,0 +1,29 @@
+Weekly update: HR, week ending 23 March 2026
+Type: weekly update
+From: Nadia Hussain, HR Manager
+Date: 23 March 2026
+Department: HR
+Ref: VL-HRM-2026-0220
+
+To: Nadia Hussain <nadia.hussain@vantora.example>
+Subject: Weekly update: HR, week ending 23 March 2026
+Sent: Monday 23 March 2026 15:18
+
+Dear colleagues,
+
+Quick update for the week ending 23 March 2026.
+
+This week:
+- Leave balances will be reviewed in the next quarter.
+- Attrition is at 3 percent annualised, with most exits in Operations.
+
+Next week:
+- Follow up on open vendor invoices
+- Meet the audit team
+
+Blockers: one approval pending.
+
+Warm regards,
+Nadia Hussain
+HR Manager, Vantora Logistics
+Ext. 289 | nadia.hussain@vantora.example

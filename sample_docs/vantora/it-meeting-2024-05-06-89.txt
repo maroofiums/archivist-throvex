@@ -1,0 +1,41 @@
+IT meeting notes, 6 May 2024
+Type: meeting note
+From: Danish Khan, Systems Engineer
+Date: 6 May 2024
+Department: IT
+Ref: VL-ITS-2024-0348
+
+Date: Monday 6 May 2024, 11:00
+Location: Teams
+Present: Danish Khan, Mehwish Ali, Bilal Ahmed
+Apologies: Sara Malik, Hina Qureshi
+Minutes: Danish Khan
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Uptime was 99.6 percent. The only outage was a 40 minute VPN issue. No objections.
+
+3. Open issues
+The ERP tracking module still shows duplicate shipments in rare cases. Hina asked for a follow-up next month.
+
+4. Planning
+Phishing simulation: 4 percent of staff clicked; refresher training is planned. The group agreed to monitor.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Move backups to a second region
+Decision owner: Danish Khan
+Reason: A single-site failure would stop dispatch.
+
+Action items
+| Action                       | Owner       | Due    |
+|------------------------------|-------------|--------|
+| Confirm numbers with Finance | Mehwish Ali | 20 May |
+| Share the revised plan       | Bilal Ahmed | 20 May |
+| Share the revised plan       | Mehwish Ali | 13 May |
+
+AOB: Parking on site is full; HR to review.
+Next meeting: 3 June 2024.

@@ -1,0 +1,28 @@
+Monthly vendor SLA report: CleanLine Facilities, August 2026
+Type: report
+From: Ayaan Raza, Procurement Analyst
+Date: 10 August 2026
+Department: Procurement
+Ref: VL-PRO-2026-0145
+
+Vendor: CleanLine Facilities
+Period: August 2026
+Prepared by: Ayaan Raza
+
+1. Headline
+On-time delivery for CleanLine Facilities was 93 percent against a 95 percent target. Damage rate was 0.8 percent and average response time to issues was 10 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes |
+|--------|---------|-----------|-------|
+| Week 1 | 96%     | 58        | -     |
+| Week 2 | 93%     | 51        | -     |
+| Week 3 | 88%     | 48        | -     |
+| Week 4 | 95%     | 58        | -     |
+
+3. Comments
+Dispatch reports that updates arrive late and usually only after a call.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

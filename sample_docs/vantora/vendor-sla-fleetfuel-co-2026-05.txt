@@ -1,0 +1,28 @@
+Monthly vendor SLA report: FleetFuel Co, May 2026
+Type: report
+From: Ayaan Raza, Procurement Analyst
+Date: 11 May 2026
+Department: Procurement
+Ref: VL-PRO-2026-0573
+
+Vendor: FleetFuel Co
+Period: May 2026
+Prepared by: Ayaan Raza
+
+1. Headline
+On-time delivery for FleetFuel Co was 94 percent against a 95 percent target. Damage rate was 0.8 percent and average response time to issues was 7 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes            |
+|--------|---------|-----------|------------------|
+| Week 1 | 94%     | 50        | -                |
+| Week 2 | 95%     | 65        | -                |
+| Week 3 | 91%     | 62        | 1 damaged pallet |
+| Week 4 | 89%     | 48        | 1 late customs   |
+
+3. Comments
+No complaints were logged by customers this month.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

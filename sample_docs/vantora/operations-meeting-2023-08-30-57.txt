@@ -1,0 +1,41 @@
+Operations meeting notes, 30 August 2023
+Type: meeting note
+From: Hina Qureshi, Operations Director
+Date: 30 August 2023
+Department: Operations
+Ref: VL-OPS-2023-0951
+
+Date: Wednesday 30 August 2023, 15:00
+Location: Boardroom 2
+Present: Hina Qureshi, Usman Tariq, Nadia Hussain, Omar Siddiqui
+Apologies: Sara Malik, Hina Qureshi
+Minutes: Hina Qureshi
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Volumes were up about 17 percent on last month, mostly on the Lahore lane. The group agreed to monitor.
+
+3. Open issues
+Overtime hours are above plan and need a hiring answer. Noted for the next meeting.
+
+4. Planning
+Two shipments were delayed by port congestion; customers were informed same day. The group agreed to monitor.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Add a second night shift at the Korangi warehouse
+Decision owner: Hina Qureshi
+Reason: Peak-season backlog reached four days.
+
+Action items
+| Action                       | Owner         | Due          |
+|------------------------------|---------------|--------------|
+| Confirm numbers with Finance | Nadia Hussain | 20 September |
+| Share the revised plan       | Nadia Hussain | 20 September |
+| Share the revised plan       | Nadia Hussain | 13 September |
+
+AOB: none.
+Next meeting: 27 September 2023.

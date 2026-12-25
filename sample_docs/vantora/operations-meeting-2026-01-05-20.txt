@@ -1,0 +1,40 @@
+Operations meeting notes, 5 January 2026
+Type: meeting note
+From: Hina Qureshi, Operations Director
+Date: 5 January 2026
+Department: Operations
+Ref: VL-OPS-2026-0347
+
+Date: Monday 5 January 2026, 09:30
+Location: Teams
+Present: Nadia Hussain, Bilal Ahmed, Omar Siddiqui, Hina Qureshi
+Minutes: Hina Qureshi
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Fleet availability stood at 11 percent. Three trucks are waiting for spare parts. The group agreed to monitor.
+
+3. Open issues
+Volumes were up about 10 percent on last month, mostly on the Lahore lane. The group agreed to monitor.
+
+4. Planning
+Overtime hours are above plan and need a hiring answer. Noted for the next meeting.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Install GPS trackers on all long-haul trucks
+Decision owner: Hina Qureshi
+Reason: Cuts theft risk and improves ETAs.
+
+Action items
+| Action                       | Owner         | Due        |
+|------------------------------|---------------|------------|
+| Update the tracker           | Hina Qureshi  | 12 January |
+| Confirm numbers with Finance | Omar Siddiqui | 19 January |
+| Confirm numbers with Finance | Omar Siddiqui | 26 January |
+
+AOB: Reminder to submit leave plans for the holiday season.
+Next meeting: 2 February 2026.

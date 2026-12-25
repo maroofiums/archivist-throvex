@@ -1,0 +1,29 @@
+ERP migration status report
+Type: report
+From: Omar Siddiqui, IT Manager
+Date: 15 November 2023
+Department: IT
+Ref: VL-ITS-2023-0967
+
+Prepared for: Executive Committee
+Period: Q4 2023
+
+1. Summary
+The ERP migration is complete for Finance and Operations. Procurement follows in the first quarter.
+
+2. Status
+| Module      | Status  | Go-live     | Open defects |
+|-------------|---------|-------------|--------------|
+| Finance     | Live    | 3 Oct 2023  | 0            |
+| Operations  | Live    | 30 Oct 2023 | 2 minor      |
+| Procurement | Planned | Q1 2024     | -            |
+
+3. Risks
+Procurement data is spread across personal spreadsheets; cleanup is the main risk for the Q1 go-live.
+
+Decision: Move to a single ERP
+Decision owner: Omar Siddiqui
+Reason: Finance and Operations first, then Procurement.
+Decision status: Completed
+
+Milestone: ERP migration completes

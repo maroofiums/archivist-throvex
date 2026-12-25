@@ -1,0 +1,29 @@
+Weekly update: Finance, week ending 12 August 2025
+Type: weekly update
+From: Bilal Ahmed, Finance Lead
+Date: 12 August 2025
+Department: Finance
+Ref: VL-FIN-2025-0801
+
+To: Bilal Ahmed <bilal.ahmed@vantora.example>
+Subject: Weekly update: Finance, week ending 12 August 2025
+Sent: Tuesday 12 August 2025 15:44
+
+Hi team,
+
+Quick update for the week ending 12 August 2025.
+
+This week:
+- Audit prep is on track; two supplier confirmations are still open.
+- Cash position is healthy; receivables over 60 days are down to PKR 9 million.
+
+Next week:
+- Update the shared tracker
+- Meet the audit team
+
+Blockers: waiting on a quote.
+
+Regards,
+Bilal Ahmed
+Finance Lead, Vantora Logistics
+Ext. 290 | bilal.ahmed@vantora.example

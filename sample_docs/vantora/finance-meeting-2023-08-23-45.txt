@@ -1,0 +1,40 @@
+Finance meeting notes, 23 August 2023
+Type: meeting note
+From: Mehwish Ali, Finance Analyst
+Date: 23 August 2023
+Department: Finance
+Ref: VL-FIN-2023-0979
+
+Date: Wednesday 23 August 2023, 11:00
+Location: Boardroom 2
+Present: Mehwish Ali, Sara Malik, Omar Siddiqui, Usman Tariq, Hina Qureshi
+Apologies: Kamran Shah, Bilal Ahmed
+Minutes: Mehwish Ali
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Cash position is healthy; receivables over 60 days are down to PKR 9 million. No objections.
+
+3. Open issues
+Fuel costs ran above budget again, mainly due to unplanned top-ups. Noted for the next meeting.
+
+4. Planning
+Bilal reminded the group that capex requests close on the 20th. Hina asked for a follow-up next month.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Pay carriers within 30 days instead of 45
+Decision owner: Mehwish Ali
+Reason: Keeps strategic carriers loyal.
+
+Action items
+| Action                 | Owner        | Due       |
+|------------------------|--------------|-----------|
+| Share the revised plan | Hina Qureshi | 30 August |
+| Draft the SOP          | Sara Malik   | 30 August |
+
+AOB: none.
+Next meeting: 20 September 2023.

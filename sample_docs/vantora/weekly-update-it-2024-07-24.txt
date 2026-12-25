@@ -1,0 +1,29 @@
+Weekly update: IT, week ending 24 July 2024
+Type: weekly update
+From: Omar Siddiqui, IT Manager
+Date: 24 July 2024
+Department: IT
+Ref: VL-ITS-2024-0523
+
+To: Omar Siddiqui <omar.siddiqui@vantora.example>
+Subject: Weekly update: IT, week ending 24 July 2024
+Sent: Wednesday 24 July 2024 17:18
+
+Hi all,
+
+Quick update for the week ending 24 July 2024.
+
+This week:
+- The ERP tracking module still shows duplicate shipments in rare cases.
+- Warehouse scanners are due for replacement before peak season.
+
+Next week:
+- Finalise next month's schedule
+- Run the monthly review
+
+Blockers: one approval pending.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 268 | omar.siddiqui@vantora.example

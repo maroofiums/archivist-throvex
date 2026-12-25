@@ -1,0 +1,28 @@
+Fleet Safety Policy
+Type: policy
+From: Hina Qureshi, Operations Director
+Date: 18 April 2024
+Department: Operations
+Ref: VL-OPS-2024-0242
+
+Owner: Hina Qureshi
+Applies to: all employees
+
+1. Purpose
+This policy sets out the company's rules on fleet safety.
+
+2. Policy
+2.1 Drivers may not exceed 10 hours behind the wheel per day.
+2.2 Vehicles are inspected every 5,000 km.
+2.3 Any accident is reported to dispatch within 30 minutes.
+
+3. Exceptions
+Exceptions need written approval from the department head and HR.
+
+Version history
+| Version | Date            | Change                 |
+|---------|-----------------|------------------------|
+| v1      | 31 October 2022 | Initial version        |
+| v2      | 18 April 2024   | Reviewed and clarified |
+
+Last reviewed 18 April 2024.

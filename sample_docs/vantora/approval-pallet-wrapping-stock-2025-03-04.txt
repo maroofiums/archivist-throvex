@@ -1,0 +1,28 @@
+Emergency purchase request: pallet wrapping stock
+Type: email
+From: Bilal Ahmed, Finance Lead
+Date: 5 March 2025
+Department: Procurement
+Ref: VL-PRO-2025-0367
+
+To: Sara Malik <sara.malik@vantora.example>
+Subject: RE: Emergency purchase request: pallet wrapping stock
+Sent: Wednesday 5 March 2025 09:44
+
+Hi team,
+
+This is above PKR 500,000, so it needs the Finance Lead. Bilal Ahmed approved it on 5 March 2025 after checking the quote.
+
+Regards,
+Bilal Ahmed
+Finance Lead, Vantora Logistics
+Ext. 256 | bilal.ahmed@vantora.example
+
+-----Original Message-----
+From: Sara Malik
+Sent: Tuesday 4 March 2025 08:07
+Subject: Emergency purchase request: pallet wrapping stock
+
+> We need pallet wrapping stock urgently, estimated at PKR 900,000.
+>
+> Supplier stock is limited and the price is only held until Friday. Quote attached (valid 5 days). Cost centre: PRO-347.

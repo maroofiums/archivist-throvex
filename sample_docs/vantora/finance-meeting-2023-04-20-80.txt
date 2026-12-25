@@ -1,0 +1,41 @@
+Finance meeting notes, 20 April 2023
+Type: meeting note
+From: Bilal Ahmed, Finance Lead
+Date: 20 April 2023
+Department: Finance
+Ref: VL-FIN-2023-0230
+
+Date: Thursday 20 April 2023, 15:00
+Location: Teams
+Present: Omar Siddiqui, Mehwish Ali, Nadia Hussain, Kamran Shah, Bilal Ahmed
+Apologies: Sara Malik, Hina Qureshi
+Minutes: Bilal Ahmed
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Cash position is healthy; receivables over 60 days are down to PKR 11 million. No objections.
+
+3. Open issues
+Fuel costs ran above budget again, mainly due to unplanned top-ups. No objections.
+
+4. Planning
+Bilal reminded the group that capex requests close on the 20th. Noted for the next meeting.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Close the books on working day 5 instead of 8
+Decision owner: Bilal Ahmed
+Reason: Leadership needs numbers earlier.
+
+Action items
+| Action                       | Owner         | Due    |
+|------------------------------|---------------|--------|
+| Draft the SOP                | Nadia Hussain | 11 May |
+| Share the revised plan       | Nadia Hussain | 11 May |
+| Confirm numbers with Finance | Kamran Shah   | 4 May  |
+
+AOB: Parking on site is full; HR to review.
+Next meeting: 18 May 2023.

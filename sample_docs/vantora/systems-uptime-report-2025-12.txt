@@ -1,0 +1,23 @@
+Systems uptime report, December 2025
+Type: report
+From: Bilal Ahmed, Finance Lead
+Date: 22 December 2025
+Department: Finance
+Ref: VL-FIN-2025-0308
+
+Prepared by: Bilal Ahmed
+Period: December 2025
+
+1. Summary
+Deliveries completed: 8,675. On-time rate: 96 percent. Cost per delivery: PKR 657. No major incidents.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 8,675      | 13,046     |
+| On-time rate            | 96%        | 90%        |
+| Cost per delivery (PKR) | 657        | 591        |
+| Customer complaints     | 10         | 24         |
+
+3. Outlook
+No change is expected next month.

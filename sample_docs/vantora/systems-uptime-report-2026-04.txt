@@ -1,0 +1,23 @@
+Systems uptime report, April 2026
+Type: report
+From: Omar Siddiqui, IT Manager
+Date: 7 April 2026
+Department: IT
+Ref: VL-ITS-2026-0838
+
+Prepared by: Omar Siddiqui
+Period: April 2026
+
+1. Summary
+Deliveries completed: 14,110. On-time rate: 96 percent. Cost per delivery: PKR 604. No major incidents.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 14,110     | 10,882     |
+| On-time rate            | 96%        | 95%        |
+| Cost per delivery (PKR) | 604        | 589        |
+| Customer complaints     | 24         | 21         |
+
+3. Outlook
+We expect volumes to rise ahead of the holiday season.

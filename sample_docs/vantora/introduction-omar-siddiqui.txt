@@ -1,0 +1,23 @@
+Introduction: Omar Siddiqui
+Type: email
+From: Omar Siddiqui, IT Manager
+Date: 1 July 2019
+Department: IT
+Ref: VL-ITS-2019-0733
+
+To: All staff <all@vantora.example>
+Subject: Introduction: Omar Siddiqui
+Sent: Monday 1 July 2019 13:18
+
+Hi all,
+
+I joined the IT team today as IT Manager and wanted to say hello.
+
+Joined: 1 July 2019
+
+I will be working with Nadia Hussain on the it priorities for the year. Please stop by and say hi.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 210 | omar.siddiqui@vantora.example

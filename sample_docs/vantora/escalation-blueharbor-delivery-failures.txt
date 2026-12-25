@@ -1,0 +1,28 @@
+Escalation: BlueHarbor delivery failures
+Type: email
+From: Sara Malik, Head of Procurement
+Date: 19 May 2025
+Department: Procurement
+Ref: VL-PRO-2025-0928
+
+To: Hina Qureshi <hina.qureshi@vantora.example>, Bilal Ahmed <bilal.ahmed@vantora.example>
+Cc: Omar Siddiqui <omar.siddiqui@vantora.example>
+Subject: Escalation: BlueHarbor delivery failures
+Sent: Monday 19 May 2025 08:12
+
+Dear all,
+
+I need to escalate the situation with BlueHarbor Shipping.
+
+BlueHarbor has now missed three delivery SLAs this quarter, and a customs documentation error held a 14-container shipment for 9 days at Port Qasim. Their account manager acknowledged the error but has not offered a credit.
+
+Customer complaints about late deliveries doubled in May (from 11 to 23 tickets). Two of our larger accounts have asked for a call with us.
+
+I am asking the Head of Operations and Finance to join a vendor review in June to decide whether we continue with BlueHarbor Shipping. I have asked Kestrel Cargo for a formal quote so we have a comparison.
+
+Hina, Bilal, can you hold the second week of June free? I will send an invite today.
+
+Kind regards,
+Sara Malik
+Head of Procurement, Vantora Logistics
+Ext. 289 | sara.malik@vantora.example

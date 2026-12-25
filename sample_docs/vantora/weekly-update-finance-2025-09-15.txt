@@ -1,0 +1,29 @@
+Weekly update: Finance, week ending 15 September 2025
+Type: weekly update
+From: Bilal Ahmed, Finance Lead
+Date: 15 September 2025
+Department: Finance
+Ref: VL-FIN-2025-0943
+
+To: Bilal Ahmed <bilal.ahmed@vantora.example>
+Subject: Weekly update: Finance, week ending 15 September 2025
+Sent: Monday 15 September 2025 17:07
+
+Hi team,
+
+Quick update for the week ending 15 September 2025.
+
+This week:
+- Cash position is healthy; receivables over 60 days are down to PKR 15 million.
+- Bilal reminded the group that capex requests close on the 20th.
+
+Next week:
+- Meet the audit team
+- Update the shared tracker
+
+Blockers: waiting on a quote.
+
+Regards,
+Bilal Ahmed
+Finance Lead, Vantora Logistics
+Ext. 216 | bilal.ahmed@vantora.example

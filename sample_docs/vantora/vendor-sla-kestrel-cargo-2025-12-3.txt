@@ -1,0 +1,28 @@
+Monthly vendor SLA report: Kestrel Cargo, December 2025
+Type: report
+From: Hina Qureshi, Operations Director
+Date: 10 December 2025
+Department: Procurement
+Ref: VL-PRO-2025-0324
+
+Vendor: Kestrel Cargo
+Period: December 2025
+Prepared by: Hina Qureshi
+
+1. Headline
+On-time delivery for Kestrel Cargo was 98 percent against a 95 percent target. Damage rate was 1.9 percent and average response time to issues was 9 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes           |
+|--------|---------|-----------|-----------------|
+| Week 1 | 100%    | 60        | -               |
+| Week 2 | 99%     | 63        | 1 late customs  |
+| Week 3 | 100%    | 42        | -               |
+| Week 4 | 100%    | 54        | driver shortage |
+
+3. Comments
+Communication was good and the account manager joined the weekly call.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

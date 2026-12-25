@@ -1,0 +1,40 @@
+IT meeting notes, 12 August 2024
+Type: meeting note
+From: Danish Khan, Systems Engineer
+Date: 12 August 2024
+Department: IT
+Ref: VL-ITS-2024-0518
+
+Date: Monday 12 August 2024, 15:00
+Location: Boardroom 2
+Present: Danish Khan, Sara Malik, Kamran Shah, Mehwish Ali
+Apologies: Usman Tariq, Bilal Ahmed
+Minutes: Danish Khan
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+The ERP tracking module still shows duplicate shipments in rare cases. No objections.
+
+3. Open issues
+Warehouse scanners are due for replacement before peak season. No objections.
+
+4. Planning
+Phishing simulation: 11 percent of staff clicked; refresher training is planned. No objections.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Retire the old tracking spreadsheet
+Decision owner: Danish Khan
+Reason: The ERP tracking module replaces it.
+
+Action items
+| Action                   | Owner       | Due         |
+|--------------------------|-------------|-------------|
+| Send the vendor reminder | Mehwish Ali | 26 August   |
+| Update the tracker       | Mehwish Ali | 2 September |
+
+AOB: Fire drill planned next month.
+Next meeting: 9 September 2024.

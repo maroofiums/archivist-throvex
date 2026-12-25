@@ -1,0 +1,28 @@
+Monthly vendor SLA report: FleetFuel Co, November 2023
+Type: report
+From: Sara Malik, Head of Procurement
+Date: 1 November 2023
+Department: Procurement
+Ref: VL-PRO-2023-0283
+
+Vendor: FleetFuel Co
+Period: November 2023
+Prepared by: Sara Malik
+
+1. Headline
+On-time delivery for FleetFuel Co was 95 percent against a 95 percent target. Damage rate was 0.8 percent and average response time to issues was 9 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes           |
+|--------|---------|-----------|-----------------|
+| Week 1 | 96%     | 61        | -               |
+| Week 2 | 95%     | 65        | driver shortage |
+| Week 3 | 98%     | 61        | -               |
+| Week 4 | 90%     | 64        | driver shortage |
+
+3. Comments
+Communication was good and the account manager joined the weekly call.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

@@ -1,0 +1,34 @@
+IT meeting notes, 30 December 2024
+Type: meeting note
+From: Danish Khan, Systems Engineer
+Date: 30 December 2024
+Department: IT
+Ref: VL-ITS-2024-0360
+
+Date: Monday 30 December 2024, 15:00
+Location: Boardroom 2
+Present: Bilal Ahmed, Danish Khan, Nadia Hussain
+Apologies: Sara Malik, Hina Qureshi
+Minutes: Danish Khan
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+The ERP tracking module still shows duplicate shipments in rare cases. The group agreed to monitor.
+
+3. Open issues
+Warehouse scanners are due for replacement before peak season. No objections.
+
+4. Planning
+Phishing simulation: 10 percent of staff clicked; refresher training is planned. No objections.
+
+Action items
+| Action                       | Owner         | Due        |
+|------------------------------|---------------|------------|
+| Confirm numbers with Finance | Nadia Hussain | 13 January |
+| Draft the SOP                | Nadia Hussain | 13 January |
+| Share the revised plan       | Bilal Ahmed   | 6 January  |
+
+AOB: Fire drill planned next month.
+Next meeting: 27 January 2025.

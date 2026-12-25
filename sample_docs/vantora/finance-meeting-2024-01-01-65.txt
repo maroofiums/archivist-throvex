@@ -1,0 +1,34 @@
+Finance meeting notes, 1 January 2024
+Type: meeting note
+From: Bilal Ahmed, Finance Lead
+Date: 1 January 2024
+Department: Finance
+Ref: VL-FIN-2024-0290
+
+Date: Monday 1 January 2024, 10:00
+Location: Meeting Room 3
+Present: Bilal Ahmed, Nadia Hussain, Mehwish Ali, Kamran Shah, Danish Khan
+Apologies: Sara Malik, Hina Qureshi
+Minutes: Bilal Ahmed
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Fuel costs ran above budget again, mainly due to unplanned top-ups. No objections.
+
+3. Open issues
+Audit prep is on track; two supplier confirmations are still open. The group agreed to monitor.
+
+4. Planning
+Cash position is healthy; receivables over 60 days are down to PKR 10 million. No objections.
+
+Action items
+| Action                       | Owner       | Due        |
+|------------------------------|-------------|------------|
+| Draft the SOP                | Danish Khan | 22 January |
+| Send the vendor reminder     | Mehwish Ali | 8 January  |
+| Confirm numbers with Finance | Kamran Shah | 15 January |
+
+AOB: Fire drill planned next month.
+Next meeting: 29 January 2024.

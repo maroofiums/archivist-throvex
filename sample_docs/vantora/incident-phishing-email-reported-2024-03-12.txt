@@ -1,0 +1,28 @@
+Incident report: Phishing email reported
+Type: incident
+From: Danish Khan, Systems Engineer
+Date: 12 March 2024
+Department: IT
+Ref: VL-ITS-2024-0161
+
+Incident lead: Danish Khan
+Severity: Medium
+
+1. What happened
+Staff received an email claiming to be from the CEO asking for gift cards.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 07:20 | Issue first reported  |
+| 07:35 | Response team engaged |
+| 10:10 | Service restored      |
+
+3. Impact
+3 deliveries were delayed and 0 customers were contacted.
+
+4. Root cause
+No technical failure; social engineering.
+
+5. Follow-up
+Security reminder circulated and mail filtering tightened.

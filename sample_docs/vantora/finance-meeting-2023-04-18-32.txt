@@ -1,0 +1,33 @@
+Finance meeting notes, 18 April 2023
+Type: meeting note
+From: Bilal Ahmed, Finance Lead
+Date: 18 April 2023
+Department: Finance
+Ref: VL-FIN-2023-0725
+
+Date: Tuesday 18 April 2023, 11:00
+Location: Meeting Room 3
+Present: Bilal Ahmed, Hina Qureshi, Mehwish Ali, Usman Tariq
+Apologies: Sara Malik, Kamran Shah
+Minutes: Bilal Ahmed
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Bilal reminded the group that capex requests close on the 20th. The group agreed to monitor.
+
+3. Open issues
+Audit prep is on track; two supplier confirmations are still open. Hina asked for a follow-up next month.
+
+4. Planning
+Fuel costs ran above budget again, mainly due to unplanned top-ups. Noted for the next meeting.
+
+Action items
+| Action                   | Owner       | Due   |
+|--------------------------|-------------|-------|
+| Send the vendor reminder | Mehwish Ali | 9 May |
+| Update the tracker       | Bilal Ahmed | 9 May |
+
+AOB: Reminder to submit leave plans for the holiday season.
+Next meeting: 16 May 2023.

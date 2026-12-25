@@ -1,0 +1,28 @@
+Incident report: Warehouse power outage
+Type: incident
+From: Kamran Shah, Fleet Supervisor
+Date: 5 August 2024
+Department: Operations
+Ref: VL-OPS-2024-0829
+
+Incident lead: Kamran Shah
+Severity: High
+
+1. What happened
+The Korangi warehouse lost mains power; the generator failed to start.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 07:05 | Issue first reported  |
+| 07:45 | Response team engaged |
+| 09:30 | Service restored      |
+
+3. Impact
+2 deliveries were delayed and 2 customers were contacted.
+
+4. Root cause
+Generator battery had not been replaced.
+
+5. Follow-up
+Monthly generator test added to the facilities checklist.

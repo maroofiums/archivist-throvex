@@ -1,0 +1,41 @@
+Q2 vendor review meeting notes
+Type: meeting note
+From: Sara Malik, Head of Procurement
+Date: 12 June 2025
+Department: Procurement
+Ref: VL-PRO-2025-0532
+
+Date: Thursday 12 June 2025, 14:00-15:10
+Location: Boardroom 2, Head Office (Teams link for remote attendees)
+Present: Sara Malik (chair), Hina Qureshi, Bilal Ahmed, Omar Siddiqui
+Apologies: Nadia Hussain
+Minutes: Sara Malik
+
+1. Matters arising
+The customs error from May was closed with the broker; BlueHarbor has still not issued the credit note.
+
+2. BlueHarbor performance
+BlueHarbor's on-time delivery fell to 81 percent in May against a 95 percent target, the third month in a row below 90. Under the Vendor Management Policy this triggers a review. Hina reported that dispatch is now spending about two hours a day chasing them for status.
+
+3. Kestrel Cargo proposal
+Kestrel quoted 12 percent lower than BlueHarbor on the Karachi-Lahore lane and accepts penalty clauses for delays. Bilal noted that a switch mid-year would need contract approval but no extra budget. Omar confirmed that Kestrel's tracking feed can be connected to the ERP in about three weeks.
+
+4. Decision
+After discussion the group agreed to replace BlueHarbor from the start of Q3.
+
+Decision: Replace BlueHarbor Shipping with Kestrel Cargo from Q3 2025
+Decision owner: Sara Malik
+Reason: Missed SLAs, a customs error and a 12 percent lower quote with delay penalties.
+
+Milestone: Freight forwarder replaced
+
+Action items
+| Action                                            | Owner         | Due          |
+|---------------------------------------------------|---------------|--------------|
+| Sign the Kestrel contract                         | Sara Malik    | 30 June 2025 |
+| Connect Kestrel tracking feed to the ERP          | Omar Siddiqui | 4 July 2025  |
+| Notify BlueHarbor in writing (30 days notice)     | Sara Malik    | 13 June 2025 |
+| Move open BlueHarbor invoices to final settlement | Bilal Ahmed   | 31 July 2025 |
+
+AOB: none.
+Next review: Q3 vendor review, September 2025.

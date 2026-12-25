@@ -1,0 +1,13 @@
+MEMO: Vendor change for cloud hosting (Q3)
+From: Hannah Cole, Head of Infrastructure
+Date: 14 September
+
+We moved hosting from NimbusCloud to Stratus Hosting at the start of Q3. Three reasons drove the decision.
+
+First, cost. NimbusCloud raised prices by 22 percent in June, which would have added about 180,000 dollars per year. Stratus offered a three-year fixed rate.
+
+Second, reliability. NimbusCloud had four outages in six months, including an 11 hour incident in May that stopped customer checkouts. Stratus guarantees 99.95 percent uptime with financial penalties.
+
+Third, support. Stratus assigns a named engineer to our account. Migration was completed on 30 August with no customer downtime.
+
+Risks: Stratus has no data centre in the Asia region yet. Latency for our Singapore customers increased by 35 milliseconds. We accepted this trade-off and will revisit in Q1.

@@ -1,0 +1,31 @@
+Vendor Management Policy v3
+Type: policy
+From: Sara Malik, Head of Procurement
+Date: 3 February 2025
+Department: Procurement
+Ref: VL-PRO-2025-0448
+
+Owner: Head of Procurement
+Applies to: all departments buying from external vendors
+
+1. Purpose
+To make sure vendors are chosen, scored and replaced consistently, and that decisions can be explained later.
+
+2. Scoring
+Vendors are scored monthly on on-time delivery, damage rate and response time. Scores are published in the monthly vendor SLA report.
+
+3. Improvement plans
+Any vendor below 90 percent on-time for two months in a row is placed on a written improvement plan.
+
+4. Replacement
+A vendor with repeated SLA breaches in a single quarter must be reviewed and may be replaced with approval from the Head of Procurement. The review must include Operations and Finance.
+
+5. Records
+The outcome and reasons are recorded in the minutes of the vendor review.
+
+Version history
+| Version | Date            | Change                                                                |
+|---------|-----------------|-----------------------------------------------------------------------|
+| v1      | March 2022      | Initial policy                                                        |
+| v2      | January 2024    | Added monthly scoring                                                 |
+| v3      | 3 February 2025 | Added review and replacement rule; Operations and Finance must attend |

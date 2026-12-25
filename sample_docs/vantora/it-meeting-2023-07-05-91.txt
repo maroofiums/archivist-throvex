@@ -1,0 +1,34 @@
+IT meeting notes, 5 July 2023
+Type: meeting note
+From: Omar Siddiqui, IT Manager
+Date: 5 July 2023
+Department: IT
+Ref: VL-ITS-2023-0943
+
+Date: Wednesday 5 July 2023, 10:00
+Location: Teams
+Present: Omar Siddiqui, Nadia Hussain, Mehwish Ali
+Apologies: Sara Malik, Hina Qureshi
+Minutes: Omar Siddiqui
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Uptime was 99.11 percent. The only outage was a 40 minute VPN issue. No objections.
+
+3. Open issues
+Phishing simulation: 17 percent of staff clicked; refresher training is planned. Noted for the next meeting.
+
+4. Planning
+Warehouse scanners are due for replacement before peak season. The group agreed to monitor.
+
+Action items
+| Action                   | Owner         | Due     |
+|--------------------------|---------------|---------|
+| Share the revised plan   | Mehwish Ali   | 12 July |
+| Send the vendor reminder | Omar Siddiqui | 26 July |
+| Draft the SOP            | Nadia Hussain | 26 July |
+
+AOB: none.
+Next meeting: 2 August 2023.

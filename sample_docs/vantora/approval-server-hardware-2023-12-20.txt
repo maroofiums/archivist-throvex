@@ -1,0 +1,28 @@
+Emergency purchase request: server hardware
+Type: email
+From: Omar Siddiqui, IT Manager
+Date: 21 December 2023
+Department: IT
+Ref: VL-ITS-2023-0499
+
+To: Danish Khan <danish.khan@vantora.example>
+Subject: RE: Emergency purchase request: server hardware
+Sent: Thursday 21 December 2023 14:12
+
+Hi all,
+
+Approved under the Emergency Purchase Policy by Omar Siddiqui; justification will be filed within two working days.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 267 | omar.siddiqui@vantora.example
+
+-----Original Message-----
+From: Danish Khan
+Sent: Wednesday 20 December 2023 16:00
+Subject: Emergency purchase request: server hardware
+
+> We need server hardware urgently, estimated at PKR 85,000.
+>
+> We are down to two days of stock. Quote attached (valid 5 days). Cost centre: ITS-223.

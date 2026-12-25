@@ -1,0 +1,28 @@
+Data Retention Policy
+Type: policy
+From: Danish Khan, Systems Engineer
+Date: 30 May 2024
+Department: IT
+Ref: VL-ITS-2024-0758
+
+Owner: Omar Siddiqui
+Applies to: all employees
+
+1. Purpose
+This policy sets out the company's rules on data retention.
+
+2. Policy
+2.1 Shipment records are kept for 7 years.
+2.2 Backups are kept for 35 days.
+2.3 Legal holds override deletion schedules.
+
+3. Exceptions
+Exceptions need written approval from the department head and HR.
+
+Version history
+| Version | Date            | Change                 |
+|---------|-----------------|------------------------|
+| v1      | 29 January 2022 | Initial version        |
+| v2      | 30 May 2024     | Reviewed and clarified |
+
+Last reviewed 30 May 2024.

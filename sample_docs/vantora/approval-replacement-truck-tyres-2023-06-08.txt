@@ -1,0 +1,28 @@
+Emergency purchase request: replacement truck tyres
+Type: email
+From: Bilal Ahmed, Finance Lead
+Date: 9 June 2023
+Department: Finance
+Ref: VL-FIN-2023-0307
+
+To: Bilal Ahmed <bilal.ahmed@vantora.example>
+Subject: RE: Emergency purchase request: replacement truck tyres
+Sent: Friday 9 June 2023 10:52
+
+Hi team,
+
+This is above PKR 500,000, so it needs the Finance Lead. Bilal Ahmed approved it on 9 June 2023 after checking the quote.
+
+Regards,
+Bilal Ahmed
+Finance Lead, Vantora Logistics
+Ext. 258 | bilal.ahmed@vantora.example
+
+-----Original Message-----
+From: Bilal Ahmed
+Sent: Thursday 8 June 2023 08:44
+Subject: Emergency purchase request: replacement truck tyres
+
+> We need replacement truck tyres urgently, estimated at PKR 650,000.
+>
+> The vendor says lead time doubles after this week. Quote attached (valid 5 days). Cost centre: FIN-108.

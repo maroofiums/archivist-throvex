@@ -1,0 +1,40 @@
+Finance meeting notes, 14 July 2025
+Type: meeting note
+From: Bilal Ahmed, Finance Lead
+Date: 14 July 2025
+Department: Finance
+Ref: VL-FIN-2025-0557
+
+Date: Monday 14 July 2025, 15:00
+Location: Boardroom 2
+Present: Omar Siddiqui, Nadia Hussain, Bilal Ahmed, Sara Malik, Hina Qureshi
+Apologies: Danish Khan
+Minutes: Bilal Ahmed
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Bilal reminded the group that capex requests close on the 20th. The group agreed to monitor.
+
+3. Open issues
+Fuel costs ran above budget again, mainly due to unplanned top-ups. The group agreed to monitor.
+
+4. Planning
+Audit prep is on track; two supplier confirmations are still open. Noted for the next meeting.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Switch to quarterly forecasting
+Decision owner: Bilal Ahmed
+Reason: Monthly forecasts were too noisy to act on.
+
+Action items
+| Action                       | Owner        | Due      |
+|------------------------------|--------------|----------|
+| Confirm numbers with Finance | Bilal Ahmed  | 28 July  |
+| Send the vendor reminder     | Hina Qureshi | 4 August |
+
+AOB: Fire drill planned next month.
+Next meeting: 11 August 2025.

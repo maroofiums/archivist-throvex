@@ -1,0 +1,31 @@
+Weekly update: IT, week ending 1 June 2026
+Type: weekly update
+From: Omar Siddiqui, IT Manager
+Date: 1 June 2026
+Department: IT
+Ref: VL-ITS-2026-0489
+
+To: Omar Siddiqui <omar.siddiqui@vantora.example>
+Subject: Weekly update: IT, week ending 1 June 2026
+Sent: Monday 1 June 2026 13:52
+
+Hi all,
+
+Quick update for the week ending 1 June 2026.
+
+This week:
+- Warehouse scanners are due for replacement before peak season.
+- Uptime was 99.3 percent. The only outage was a 40 minute VPN issue.
+
+Next week:
+- Update the shared tracker
+- Run the monthly review
+
+Blockers: one approval pending.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 276 | omar.siddiqui@vantora.example
+
+This message and any attachments are confidential and intended only for the addressee. If you have received it in error, please notify the sender and delete it.

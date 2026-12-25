@@ -1,0 +1,23 @@
+Systems uptime report, May 2024
+Type: report
+From: Mehwish Ali, Finance Analyst
+Date: 14 May 2024
+Department: Finance
+Ref: VL-FIN-2024-0872
+
+Prepared by: Mehwish Ali
+Period: May 2024
+
+1. Summary
+Deliveries completed: 10,792. On-time rate: 90 percent. Cost per delivery: PKR 614. No major incidents.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 10,792     | 10,552     |
+| On-time rate            | 90%        | 93%        |
+| Cost per delivery (PKR) | 614        | 718        |
+| Customer complaints     | 10         | 8          |
+
+3. Outlook
+We expect volumes to rise ahead of the holiday season.

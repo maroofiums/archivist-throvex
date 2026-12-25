@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 30% 98%;
+    --foreground: 235 30% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 235 30% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 235 30% 14%;
+    --primary: 243 62% 56%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 28% 96%;
+    --secondary-foreground: 235 25% 25%;
+    --muted: 240 28% 95%;
+    --muted-foreground: 238 14% 44%;
+    --accent: 168 65% 38%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 74% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 240 22% 88%;
+    --input: 240 22% 84%;
+    --ring: 243 62% 56%;
+    --radius: 1rem;
+    --glass: 0 0% 100%;
+    --glass-border: 240 24% 88%;
+    --chart-1: 243 62% 56%;
+    --chart-2: 168 65% 38%;
+    --chart-3: 24 90% 62%;
+    --chart-4: 199 80% 52%;
+    --chart-5: 340 70% 58%;
+  }
+
+  .dark {
+    --background: 236 32% 8%;
+    --foreground: 240 25% 94%;
+    --card: 236 28% 11%;
+    --card-foreground: 240 25% 94%;
+    --popover: 236 28% 11%;
+    --popover-foreground: 240 25% 94%;
+    --primary: 243 80% 70%;
+    --primary-foreground: 236 40% 10%;
+    --secondary: 236 24% 16%;
+    --secondary-foreground: 240 20% 82%;
+    --muted: 236 24% 15%;
+    --muted-foreground: 240 14% 62%;
+    --accent: 168 60% 45%;
+    --accent-foreground: 236 40% 8%;
+    --destructive: 0 70% 58%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 236 20% 22%;
+    --input: 236 20% 26%;
+    --ring: 243 80% 70%;
+    --glass: 236 28% 13%;
+    --glass-border: 236 22% 24%;
+    --chart-1: 243 80% 70%;
+    --chart-2: 168 60% 48%;
+    --chart-3: 24 90% 66%;
+    --chart-4: 199 80% 60%;
+    --chart-5: 340 70% 64%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: 'ss01' on;
+  }
+  ::selection {
+    @apply bg-primary/20;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: hsl(var(--glass) / 0.62);
+    backdrop-filter: blur(18px) saturate(1.4);
+    -webkit-backdrop-filter: blur(18px) saturate(1.4);
+    border: 1px solid hsl(var(--glass-border) / 0.7);
+  }
+  .glass-strong {
+    background: hsl(var(--glass) / 0.85);
+    backdrop-filter: blur(24px) saturate(1.5);
+    -webkit-backdrop-filter: blur(24px) saturate(1.5);
+    border: 1px solid hsl(var(--glass-border) / 0.8);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+}
+
+/* ---------- mesh gradient backgrounds ---------- */
+.mesh-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-color: hsl(var(--background));
+  overflow: hidden;
+}
+.mesh-bg::before,
+.mesh-bg::after {
+  content: '';
+  position: absolute;
+  width: 60vmax;
+  height: 60vmax;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.5;
+  animation: mesh-drift 26s ease-in-out infinite alternate;
+}
+.mesh-bg::before {
+  background: radial-gradient(circle at 30% 30%, #c7b8f5, transparent 65%),
+    radial-gradient(circle at 70% 60%, #f8cdbc, transparent 60%);
+  top: -20vmax;
+  left: -15vmax;
+}
+.mesh-bg::after {
+  background: radial-gradient(circle at 40% 40%, #bfe8d9, transparent 62%),
+    radial-gradient(circle at 65% 35%, #bcd9f7, transparent 60%);
+  bottom: -22vmax;
+  right: -14vmax;
+  animation-delay: -13s;
+}
+.dark .mesh-bg::before,
+.dark .mesh-bg::after {
+  opacity: 0.22;
+}
+@keyframes mesh-drift {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(4vmax, 3vmax) scale(1.08);
+  }
+  100% {
+    transform: translate(-3vmax, -2vmax) scale(0.95);
+  }
+}
+
+/* ---------- the Orb ---------- */
+.orb-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.orb {
+  border-radius: 9999px;
+  background: conic-gradient(
+    from 210deg,
+    #a78bfa,
+    #f0abfc,
+    #fbcfe8,
+    #fcd9bd,
+    #a5f3e0,
+    #a5cdfc,
+    #a78bfa
+  );
+  filter: saturate(1.15);
+  box-shadow:
+    inset 0 0 24px rgba(255, 255, 255, 0.55),
+    inset -8px -10px 28px rgba(120, 90, 220, 0.35),
+    0 18px 50px -12px rgba(130, 100, 230, 0.45);
+  animation: orb-breathe 7s ease-in-out infinite, orb-hue 14s linear infinite;
+  position: relative;
+}
+.orb::after {
+  content: '';
+  position: absolute;
+  inset: 12%;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.08) 55%, transparent 70%);
+}
+.orb-thinking {
+  animation-duration: 2.2s, 5s;
+}
+@keyframes orb-breathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+}
+@keyframes orb-hue {
+  to {
+    filter: hue-rotate(40deg) saturate(1.15);
+  }
+}
+
+/* ---------- rainbow input border ---------- */
+.rainbow-border {
+  position: relative;
+  border-radius: 1.5rem;
+  padding: 1.5px;
+  background: linear-gradient(90deg, #a78bfa, #f0abfc, #fbcfe8, #a5f3e0, #93c5fd, #a78bfa);
+  background-size: 300% 100%;
+  animation: rainbow-slide 6s linear infinite;
+  transition: box-shadow 0.3s ease;
+}
+@keyframes rainbow-slide {
+  to {
+    background-position: 300% 0;
+  }
+}
+.rainbow-border-idle {
+  background: hsl(var(--glass-border) / 0.9);
+  animation: none;
+}
+
+/* ---------- citation chips ---------- */
+.cite-chip {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.cite-chip:hover {
+  transform: translateY(-1px);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-fade-up {
+  animation: fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.caret::after {
+  content: '';
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 2px;
+  background: hsl(var(--primary));
+  vertical-align: text-bottom;
+  animation: caret-blink 1s steps(1) infinite;
+}
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

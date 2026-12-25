@@ -1,0 +1,28 @@
+Emergency purchase request: emergency fuel top-up
+Type: email
+From: Omar Siddiqui, IT Manager
+Date: 27 February 2025
+Department: IT
+Ref: VL-ITS-2025-0204
+
+To: Danish Khan <danish.khan@vantora.example>
+Subject: RE: Emergency purchase request: emergency fuel top-up
+Sent: Thursday 27 February 2025 10:00
+
+Hi all,
+
+Approved under the Emergency Purchase Policy by Omar Siddiqui; justification will be filed within two working days.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 231 | omar.siddiqui@vantora.example
+
+-----Original Message-----
+From: Danish Khan
+Sent: Wednesday 26 February 2025 09:52
+Subject: Emergency purchase request: emergency fuel top-up
+
+> We need emergency fuel top-up urgently, estimated at PKR 85,000.
+>
+> We are down to two days of stock. Quote attached (valid 5 days). Cost centre: ITS-233.

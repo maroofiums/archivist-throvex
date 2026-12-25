@@ -1,0 +1,23 @@
+Cost review, March 2023
+Type: report
+From: Mehwish Ali, Finance Analyst
+Date: 16 March 2023
+Department: Finance
+Ref: VL-FIN-2023-0982
+
+Prepared by: Mehwish Ali
+Period: March 2023
+
+1. Summary
+Deliveries completed: 9,058. On-time rate: 94 percent. Cost per delivery: PKR 656. No major incidents.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 9,058      | 13,764     |
+| On-time rate            | 94%        | 91%        |
+| Cost per delivery (PKR) | 656        | 648        |
+| Customer complaints     | 40         | 27         |
+
+3. Outlook
+Costs should ease once the fuel contract is renegotiated.

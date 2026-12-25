@@ -1,0 +1,28 @@
+Monthly vendor SLA report: FleetFuel Co, April 2024
+Type: report
+From: Sara Malik, Head of Procurement
+Date: 23 April 2024
+Department: Procurement
+Ref: VL-PRO-2024-0402
+
+Vendor: FleetFuel Co
+Period: April 2024
+Prepared by: Sara Malik
+
+1. Headline
+On-time delivery for FleetFuel Co was 96 percent against a 95 percent target. Damage rate was 1.2 percent and average response time to issues was 4 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes            |
+|--------|---------|-----------|------------------|
+| Week 1 | 100%    | 60        | -                |
+| Week 2 | 100%    | 60        | -                |
+| Week 3 | 100%    | 49        | 1 damaged pallet |
+| Week 4 | 93%     | 41        | driver shortage  |
+
+3. Comments
+Dispatch reports that updates arrive late and usually only after a call.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

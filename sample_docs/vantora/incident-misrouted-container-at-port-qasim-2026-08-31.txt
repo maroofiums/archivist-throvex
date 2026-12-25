@@ -1,0 +1,28 @@
+Incident report: Misrouted container at Port Qasim
+Type: incident
+From: Hina Qureshi, Operations Director
+Date: 31 August 2026
+Department: Operations
+Ref: VL-OPS-2026-0175
+
+Incident lead: Hina Qureshi
+Severity: Medium
+
+1. What happened
+A container was sent to the wrong yard.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 13:15 | Issue first reported  |
+| 13:50 | Response team engaged |
+| 14:30 | Service restored      |
+
+3. Impact
+9 deliveries were delayed and 1 customers were contacted.
+
+4. Root cause
+Booking reference typed incorrectly by the vendor.
+
+5. Follow-up
+Dispatch now confirms references with the broker before release.

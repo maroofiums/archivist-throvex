@@ -1,0 +1,28 @@
+Monthly vendor SLA report: CleanLine Facilities, May 2023
+Type: report
+From: Sara Malik, Head of Procurement
+Date: 12 May 2023
+Department: Procurement
+Ref: VL-PRO-2023-0794
+
+Vendor: CleanLine Facilities
+Period: May 2023
+Prepared by: Sara Malik
+
+1. Headline
+On-time delivery for CleanLine Facilities was 96 percent against a 95 percent target. Damage rate was 1.9 percent and average response time to issues was 3 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes            |
+|--------|---------|-----------|------------------|
+| Week 1 | 98%     | 59        | 1 damaged pallet |
+| Week 2 | 100%    | 53        | 1 late customs   |
+| Week 3 | 97%     | 46        | driver shortage  |
+| Week 4 | 98%     | 43        | 1 late customs   |
+
+3. Comments
+Port congestion explains part of the dip; the vendor has shared its mitigation plan.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

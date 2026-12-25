@@ -1,0 +1,28 @@
+Monthly vendor SLA report: CleanLine Facilities, September 2024
+Type: report
+From: Sara Malik, Head of Procurement
+Date: 2 September 2024
+Department: Procurement
+Ref: VL-PRO-2024-0776
+
+Vendor: CleanLine Facilities
+Period: September 2024
+Prepared by: Sara Malik
+
+1. Headline
+On-time delivery for CleanLine Facilities was 94 percent against a 95 percent target. Damage rate was 0.8 percent and average response time to issues was 2 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes          |
+|--------|---------|-----------|----------------|
+| Week 1 | 96%     | 60        | 1 late customs |
+| Week 2 | 90%     | 48        | 1 late customs |
+| Week 3 | 94%     | 60        | 1 late customs |
+| Week 4 | 93%     | 46        | -              |
+
+3. Comments
+No complaints were logged by customers this month.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

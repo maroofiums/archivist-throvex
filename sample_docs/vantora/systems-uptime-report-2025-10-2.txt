@@ -1,0 +1,23 @@
+Systems uptime report, October 2025
+Type: report
+From: Hina Qureshi, Operations Director
+Date: 31 October 2025
+Department: Operations
+Ref: VL-OPS-2025-0858
+
+Prepared by: Hina Qureshi
+Period: October 2025
+
+1. Summary
+Deliveries completed: 10,612. On-time rate: 89 percent. Cost per delivery: PKR 596. A power cut stopped the warehouse for 3 hours.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 10,612     | 8,366      |
+| On-time rate            | 89%        | 89%        |
+| Cost per delivery (PKR) | 596        | 525        |
+| Customer complaints     | 26         | 11         |
+
+3. Outlook
+We expect volumes to rise ahead of the holiday season.

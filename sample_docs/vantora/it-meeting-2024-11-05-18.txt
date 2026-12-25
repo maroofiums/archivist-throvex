@@ -1,0 +1,41 @@
+IT meeting notes, 5 November 2024
+Type: meeting note
+From: Danish Khan, Systems Engineer
+Date: 5 November 2024
+Department: IT
+Ref: VL-ITS-2024-0663
+
+Date: Tuesday 5 November 2024, 11:00
+Location: Teams
+Present: Danish Khan, Sara Malik, Mehwish Ali
+Apologies: Usman Tariq, Kamran Shah
+Minutes: Danish Khan
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Phishing simulation: 6 percent of staff clicked; refresher training is planned. Noted for the next meeting.
+
+3. Open issues
+Warehouse scanners are due for replacement before peak season. The group agreed to monitor.
+
+4. Planning
+The ERP tracking module still shows duplicate shipments in rare cases. Noted for the next meeting.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Require multi-factor authentication for all staff
+Decision owner: Danish Khan
+Reason: Two phishing attempts in one month.
+
+Action items
+| Action                   | Owner       | Due         |
+|--------------------------|-------------|-------------|
+| Update the tracker       | Danish Khan | 12 November |
+| Share the revised plan   | Sara Malik  | 12 November |
+| Send the vendor reminder | Danish Khan | 26 November |
+
+AOB: Parking on site is full; HR to review.
+Next meeting: 3 December 2024.

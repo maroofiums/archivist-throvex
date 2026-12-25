@@ -1,0 +1,23 @@
+Operations KPI report, February 2026
+Type: report
+From: Bilal Ahmed, Finance Lead
+Date: 26 February 2026
+Department: Finance
+Ref: VL-FIN-2026-0393
+
+Prepared by: Bilal Ahmed
+Period: February 2026
+
+1. Summary
+Deliveries completed: 12,282. On-time rate: 89 percent. Cost per delivery: PKR 526. One vehicle breakdown caused a two-day delay.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 12,282     | 11,120     |
+| On-time rate            | 89%        | 90%        |
+| Cost per delivery (PKR) | 526        | 533        |
+| Customer complaints     | 8          | 17         |
+
+3. Outlook
+We expect volumes to rise ahead of the holiday season.

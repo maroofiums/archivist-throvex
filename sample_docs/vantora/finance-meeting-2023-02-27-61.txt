@@ -1,0 +1,34 @@
+Finance meeting notes, 27 February 2023
+Type: meeting note
+From: Bilal Ahmed, Finance Lead
+Date: 27 February 2023
+Department: Finance
+Ref: VL-FIN-2023-0936
+
+Date: Monday 27 February 2023, 10:00
+Location: Teams
+Present: Bilal Ahmed, Nadia Hussain, Hina Qureshi, Kamran Shah, Farah Iqbal
+Apologies: Sara Malik, Usman Tariq
+Minutes: Bilal Ahmed
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Fuel costs ran above budget again, mainly due to unplanned top-ups. Hina asked for a follow-up next month.
+
+3. Open issues
+Bilal reminded the group that capex requests close on the 20th. No objections.
+
+4. Planning
+Audit prep is on track; two supplier confirmations are still open. The group agreed to monitor.
+
+Action items
+| Action                       | Owner         | Due      |
+|------------------------------|---------------|----------|
+| Update the tracker           | Bilal Ahmed   | 13 March |
+| Confirm numbers with Finance | Nadia Hussain | 13 March |
+| Confirm numbers with Finance | Bilal Ahmed   | 20 March |
+
+AOB: Fire drill planned next month.
+Next meeting: 27 March 2023.

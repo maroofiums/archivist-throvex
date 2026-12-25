@@ -1,0 +1,28 @@
+Incident report: Truck breakdown on the M-9
+Type: incident
+From: Hina Qureshi, Operations Director
+Date: 6 May 2025
+Department: Operations
+Ref: VL-OPS-2025-0569
+
+Incident lead: Hina Qureshi
+Severity: Low
+
+1. What happened
+A long-haul truck lost power near Jamshoro with a full load.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 11:15 | Issue first reported  |
+| 11:45 | Response team engaged |
+| 13:40 | Service restored      |
+
+3. Impact
+2 deliveries were delayed and 5 customers were contacted.
+
+4. Root cause
+Fuel filter blocked by contaminated diesel.
+
+5. Follow-up
+Switch to the monthly FleetFuel contract and add filter checks to the 5,000 km inspection.

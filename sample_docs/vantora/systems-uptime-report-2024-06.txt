@@ -1,0 +1,23 @@
+Systems uptime report, June 2024
+Type: report
+From: Usman Tariq, Operations Manager
+Date: 24 June 2024
+Department: Operations
+Ref: VL-OPS-2024-0769
+
+Prepared by: Usman Tariq
+Period: June 2024
+
+1. Summary
+Deliveries completed: 14,563. On-time rate: 97 percent. Cost per delivery: PKR 634. One vehicle breakdown caused a two-day delay.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 14,563     | 8,721      |
+| On-time rate            | 97%        | 95%        |
+| Cost per delivery (PKR) | 634        | 634        |
+| Customer complaints     | 25         | 12         |
+
+3. Outlook
+No change is expected next month.

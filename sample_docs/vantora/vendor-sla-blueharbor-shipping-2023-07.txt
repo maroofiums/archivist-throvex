@@ -1,0 +1,28 @@
+Monthly vendor SLA report: BlueHarbor Shipping, July 2023
+Type: report
+From: Sara Malik, Head of Procurement
+Date: 14 July 2023
+Department: Procurement
+Ref: VL-PRO-2023-0728
+
+Vendor: BlueHarbor Shipping
+Period: July 2023
+Prepared by: Sara Malik
+
+1. Headline
+On-time delivery for BlueHarbor Shipping was 93 percent against a 95 percent target. Damage rate was 0.4 percent and average response time to issues was 8 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes           |
+|--------|---------|-----------|-----------------|
+| Week 1 | 89%     | 53        | -               |
+| Week 2 | 90%     | 42        | 1 late customs  |
+| Week 3 | 95%     | 47        | 1 late customs  |
+| Week 4 | 97%     | 42        | driver shortage |
+
+3. Comments
+No complaints were logged by customers this month.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

@@ -1,0 +1,19 @@
+Fire drill scheduled
+Type: email
+From: Nadia Hussain, HR Manager
+Date: 28 July 2025
+Department: HR
+Ref: VL-HRM-2025-0104
+
+To: All staff <all@vantora.example>
+Subject: Fire drill scheduled
+Sent: Monday 28 July 2025 12:12
+
+Dear colleagues,
+
+A fire drill will take place on 22 August 2025 at about 11:00. Please use the stairs and gather at the car park. Fire wardens, please collect your vests from reception.
+
+Warm regards,
+Nadia Hussain
+HR Manager, Vantora Logistics
+Ext. 252 | nadia.hussain@vantora.example

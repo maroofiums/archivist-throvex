@@ -1,0 +1,21 @@
+Training: defensive driving refresher
+Type: email
+From: Kamran Shah, Fleet Supervisor
+Date: 12 January 2023
+Department: Operations
+Ref: VL-OPS-2023-0500
+
+To: All staff <all@vantora.example>
+Subject: Training: defensive driving refresher
+Sent: Thursday 12 January 2023 17:00
+
+Salam all,
+
+A refresher session for all drivers runs on 6 February 2023 at the Korangi site. Attendance is mandatory; lunch is provided.
+
+Thanks,
+Kamran Shah
+Fleet Supervisor, Vantora Logistics
+Ext. 278 | kamran.shah@vantora.example
+
+This message and any attachments are confidential and intended only for the addressee. If you have received it in error, please notify the sender and delete it.

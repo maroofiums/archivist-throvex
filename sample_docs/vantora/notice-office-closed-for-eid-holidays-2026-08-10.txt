@@ -1,0 +1,21 @@
+Office closed for Eid holidays
+Type: email
+From: Nadia Hussain, HR Manager
+Date: 10 August 2026
+Department: HR
+Ref: VL-HRM-2026-0729
+
+To: All staff <all@vantora.example>
+Subject: Office closed for Eid holidays
+Sent: Monday 10 August 2026 11:18
+
+Dear colleagues,
+
+Please note the office will be closed from 28 August 2026 to 31 August 2026. Warehouse operations continue on a reduced roster; the duty rota is on the shared drive. Wishing everyone a happy Eid.
+
+Warm regards,
+Nadia Hussain
+HR Manager, Vantora Logistics
+Ext. 217 | nadia.hussain@vantora.example
+
+This message and any attachments are confidential and intended only for the addressee. If you have received it in error, please notify the sender and delete it.

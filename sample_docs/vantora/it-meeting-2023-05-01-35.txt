@@ -1,0 +1,33 @@
+IT meeting notes, 1 May 2023
+Type: meeting note
+From: Danish Khan, Systems Engineer
+Date: 1 May 2023
+Department: IT
+Ref: VL-ITS-2023-0144
+
+Date: Monday 1 May 2023, 15:00
+Location: Boardroom 2
+Present: Danish Khan, Sara Malik, Mehwish Ali, Omar Siddiqui
+Apologies: Hina Qureshi, Usman Tariq
+Minutes: Danish Khan
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Uptime was 99.6 percent. The only outage was a 40 minute VPN issue. Noted for the next meeting.
+
+3. Open issues
+Phishing simulation: 7 percent of staff clicked; refresher training is planned. No objections.
+
+4. Planning
+Warehouse scanners are due for replacement before peak season. Noted for the next meeting.
+
+Action items
+| Action                   | Owner         | Due    |
+|--------------------------|---------------|--------|
+| Send the vendor reminder | Omar Siddiqui | 22 May |
+| Update the tracker       | Sara Malik    | 8 May  |
+
+AOB: Parking on site is full; HR to review.
+Next meeting: 29 May 2023.

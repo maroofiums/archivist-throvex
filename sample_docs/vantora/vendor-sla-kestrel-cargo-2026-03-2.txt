@@ -1,0 +1,28 @@
+Monthly vendor SLA report: Kestrel Cargo, March 2026
+Type: report
+From: Ayaan Raza, Procurement Analyst
+Date: 16 March 2026
+Department: Procurement
+Ref: VL-PRO-2026-0806
+
+Vendor: Kestrel Cargo
+Period: March 2026
+Prepared by: Ayaan Raza
+
+1. Headline
+On-time delivery for Kestrel Cargo was 97 percent against a 95 percent target. Damage rate was 0.8 percent and average response time to issues was 8 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes          |
+|--------|---------|-----------|----------------|
+| Week 1 | 96%     | 48        | 1 late customs |
+| Week 2 | 100%    | 62        | -              |
+| Week 3 | 100%    | 41        | -              |
+| Week 4 | 92%     | 54        | 1 late customs |
+
+3. Comments
+Port congestion explains part of the dip; the vendor has shared its mitigation plan.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

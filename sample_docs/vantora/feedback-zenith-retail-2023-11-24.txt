@@ -1,0 +1,27 @@
+Customer feedback: Zenith Retail
+Type: customer feedback
+From: Usman Tariq, Operations Manager
+Date: 24 November 2023
+Department: Operations
+Ref: VL-OPS-2023-0826
+
+To: Hira <hira@zenith-retail.example>
+Cc: Hina Qureshi <hina.qureshi@vantora.example>
+Subject: RE: Customer feedback: Zenith Retail
+Sent: Friday 24 November 2023 10:25
+
+Team,
+
+I am sorry for the trouble. I have asked the vendor for a root cause and will call you tomorrow with a credit proposal.
+
+Regards,
+Usman Tariq
+Operations Manager, Vantora Logistics
+Ext. 214 | usman.tariq@vantora.example
+
+-----Original Message-----
+From: Hira (Zenith Retail)
+Sent: Thursday 23 November 2023 15:07
+Subject: RE: Customer feedback: Zenith Retail
+
+> Our shipment of 82 cartons arrived 2 days late and two pallets were damaged. We missed a retail deadline because of this. Please explain what happened and what you will do about it.

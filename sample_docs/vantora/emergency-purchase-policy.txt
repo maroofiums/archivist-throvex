@@ -1,0 +1,29 @@
+Emergency Purchase Policy
+Type: policy
+From: Bilal Ahmed, Finance Lead
+Date: 10 September 2024
+Department: Finance
+Ref: VL-FIN-2024-0384
+
+Owner: Finance Lead
+Approved by: Executive Committee
+
+1. Purpose
+To allow urgent purchases without waiting for the normal two-quote process, while keeping a clear record.
+
+2. Limits
+Emergency purchases up to PKR 500,000 may be approved by a department head, with written justification filed within two working days. Above PKR 500,000 the Finance Lead must approve before payment.
+
+3. What is not allowed
+Splitting a purchase to stay under the limit is a policy breach and is reported to the Finance Lead.
+
+4. Records
+Every emergency purchase is logged by Finance with the approver, amount and reason.
+
+Decision: Cap emergency purchases at PKR 500,000
+Decision owner: Bilal Ahmed
+Reason: Fast approval with a written record within two days.
+
+Milestone: Emergency purchase policy adopted
+
+This policy replaces the informal approval practice used before September 2024.

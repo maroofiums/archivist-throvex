@@ -1,0 +1,32 @@
+IT meeting notes, 15 June 2026
+Type: meeting note
+From: Omar Siddiqui, IT Manager
+Date: 15 June 2026
+Department: IT
+Ref: VL-ITS-2026-0593
+
+Date: Monday 15 June 2026, 09:30
+Location: Teams
+Present: Hina Qureshi, Bilal Ahmed, Ayaan Raza, Nadia Hussain, Omar Siddiqui
+Minutes: Omar Siddiqui
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Uptime was 99.15 percent. The only outage was a 40 minute VPN issue. Hina asked for a follow-up next month.
+
+3. Open issues
+Warehouse scanners are due for replacement before peak season. No objections.
+
+4. Planning
+Phishing simulation: 9 percent of staff clicked; refresher training is planned. The group agreed to monitor.
+
+Action items
+| Action                   | Owner         | Due     |
+|--------------------------|---------------|---------|
+| Draft the SOP            | Hina Qureshi  | 22 June |
+| Send the vendor reminder | Omar Siddiqui | 6 July  |
+
+AOB: none.
+Next meeting: 13 July 2026.

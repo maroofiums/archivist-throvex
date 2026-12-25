@@ -1,0 +1,23 @@
+Operations KPI report, July 2025
+Type: report
+From: Bilal Ahmed, Finance Lead
+Date: 7 July 2025
+Department: Finance
+Ref: VL-FIN-2025-0787
+
+Prepared by: Bilal Ahmed
+Period: July 2025
+
+1. Summary
+Deliveries completed: 12,776. On-time rate: 97 percent. Cost per delivery: PKR 728. A power cut stopped the warehouse for 3 hours.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 12,776     | 9,555      |
+| On-time rate            | 97%        | 93%        |
+| Cost per delivery (PKR) | 728        | 705        |
+| Customer complaints     | 19         | 39         |
+
+3. Outlook
+Costs should ease once the fuel contract is renegotiated.

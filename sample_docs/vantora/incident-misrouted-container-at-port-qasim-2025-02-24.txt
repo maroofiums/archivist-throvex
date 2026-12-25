@@ -1,0 +1,28 @@
+Incident report: Misrouted container at Port Qasim
+Type: incident
+From: Kamran Shah, Fleet Supervisor
+Date: 24 February 2025
+Department: Operations
+Ref: VL-OPS-2025-0338
+
+Incident lead: Kamran Shah
+Severity: Low
+
+1. What happened
+A container was sent to the wrong yard.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 09:20 | Issue first reported  |
+| 09:50 | Response team engaged |
+| 10:10 | Service restored      |
+
+3. Impact
+7 deliveries were delayed and 0 customers were contacted.
+
+4. Root cause
+Booking reference typed incorrectly by the vendor.
+
+5. Follow-up
+Dispatch now confirms references with the broker before release.

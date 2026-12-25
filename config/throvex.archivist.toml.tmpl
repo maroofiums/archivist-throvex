@@ -1,0 +1,46 @@
+# Template: run_stack.py fills the placeholders below and writes config/throvex.archivist.toml.
+# THROVEX starts and supervises llama-server from this file.
+
+[backend]
+name = "llamacpp"
+
+[backend.options]
+binary = "${BINARY}"
+model_path = "${MODEL}"
+slots = ${SLOTS}
+ctx_total = ${CTX_TOTAL}      # split across slots: ${CTX_PER_SLOT} tokens each. An Archivist prompt is about 2.5k tokens.
+threads = ${THREADS}
+startup_timeout_s = 300.0
+request_overrides = { temperature = 0.2 }
+
+[server]
+host = "127.0.0.1"
+port = ${PORT}
+model_name = "archivist-local"
+default_max_tokens = 400
+
+[queue]
+max_size = 16                 # a full queue answers 429; the Archivist then shows the raw passages
+
+# Live answers (priority 0) go before indexing/rewrite helpers (priority 5).
+[scheduler]
+name = "priority"
+
+[[admission.policies]]
+name = "feasibility"          # reject a prompt that cannot fit one slot instead of failing inside the engine
+
+[timeouts]
+queue_s = 120.0
+execution_s = 280.0
+
+[limits]
+stream_buffer = 256
+
+[telemetry]
+trace = true
+
+[tokens]
+chars_per_token = 4.0
+
+[run]
+output_dir = "runs"

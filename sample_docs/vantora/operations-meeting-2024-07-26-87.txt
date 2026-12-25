@@ -1,0 +1,33 @@
+Operations meeting notes, 26 July 2024
+Type: meeting note
+From: Kamran Shah, Fleet Supervisor
+Date: 26 July 2024
+Department: Operations
+Ref: VL-OPS-2024-0621
+
+Date: Friday 26 July 2024, 11:00
+Location: Boardroom 2
+Present: Omar Siddiqui, Mehwish Ali, Sara Malik, Kamran Shah
+Apologies: Hina Qureshi, Usman Tariq
+Minutes: Kamran Shah
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Volumes were up about 14 percent on last month, mostly on the Lahore lane. Noted for the next meeting.
+
+3. Open issues
+Fleet availability stood at 5 percent. Three trucks are waiting for spare parts. The group agreed to monitor.
+
+4. Planning
+Overtime hours are above plan and need a hiring answer. Noted for the next meeting.
+
+Action items
+| Action                       | Owner         | Due       |
+|------------------------------|---------------|-----------|
+| Update the tracker           | Omar Siddiqui | 9 August  |
+| Confirm numbers with Finance | Sara Malik    | 16 August |
+
+AOB: Reminder to submit leave plans for the holiday season.
+Next meeting: 23 August 2024.

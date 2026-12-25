@@ -1,0 +1,28 @@
+Handover Policy
+Type: policy
+From: Farah Iqbal, HR Partner
+Date: 18 March 2024
+Department: HR
+Ref: VL-HRM-2024-0324
+
+Owner: Nadia Hussain
+Applies to: all employees
+
+1. Purpose
+This policy sets out the company's rules on handover.
+
+2. Policy
+2.1 Every leaver must file a handover note listing open tasks, contract renewal dates and who to ask.
+2.2 Notes are due before the last working day.
+2.3 The line manager reviews the note and names a successor.
+
+3. Exceptions
+Exceptions need written approval from the department head and HR.
+
+Version history
+| Version | Date           | Change                 |
+|---------|----------------|------------------------|
+| v1      | 11 August 2022 | Initial version        |
+| v2      | 18 March 2024  | Reviewed and clarified |
+
+Last reviewed 18 March 2024.

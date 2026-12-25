@@ -1,0 +1,23 @@
+Safety audit, July 2024
+Type: report
+From: Hina Qureshi, Operations Director
+Date: 26 July 2024
+Department: Operations
+Ref: VL-OPS-2024-0674
+
+Prepared by: Hina Qureshi
+Period: July 2024
+
+1. Summary
+Deliveries completed: 9,671. On-time rate: 96 percent. Cost per delivery: PKR 528. A power cut stopped the warehouse for 3 hours.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 9,671      | 10,938     |
+| On-time rate            | 96%        | 95%        |
+| Cost per delivery (PKR) | 528        | 546        |
+| Customer complaints     | 40         | 19         |
+
+3. Outlook
+No change is expected next month.

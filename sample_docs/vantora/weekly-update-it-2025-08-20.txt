@@ -1,0 +1,29 @@
+Weekly update: IT, week ending 20 August 2025
+Type: weekly update
+From: Omar Siddiqui, IT Manager
+Date: 20 August 2025
+Department: IT
+Ref: VL-ITS-2025-0769
+
+To: Omar Siddiqui <omar.siddiqui@vantora.example>
+Subject: Weekly update: IT, week ending 20 August 2025
+Sent: Wednesday 20 August 2025 14:31
+
+Hi all,
+
+Quick update for the week ending 20 August 2025.
+
+This week:
+- Uptime was 99.6 percent. The only outage was a 40 minute VPN issue.
+- The ERP tracking module still shows duplicate shipments in rare cases.
+
+Next week:
+- Run the monthly review
+- Follow up on open vendor invoices
+
+Blockers: waiting on a quote.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 228 | omar.siddiqui@vantora.example

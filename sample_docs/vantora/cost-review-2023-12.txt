@@ -1,0 +1,23 @@
+Cost review, December 2023
+Type: report
+From: Omar Siddiqui, IT Manager
+Date: 8 December 2023
+Department: IT
+Ref: VL-ITS-2023-0800
+
+Prepared by: Omar Siddiqui
+Period: December 2023
+
+1. Summary
+Deliveries completed: 11,658. On-time rate: 90 percent. Cost per delivery: PKR 545. A power cut stopped the warehouse for 3 hours.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 11,658     | 9,756      |
+| On-time rate            | 90%        | 96%        |
+| Cost per delivery (PKR) | 545        | 622        |
+| Customer complaints     | 26         | 40         |
+
+3. Outlook
+No change is expected next month.

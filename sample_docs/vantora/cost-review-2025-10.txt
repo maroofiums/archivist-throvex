@@ -1,0 +1,23 @@
+Cost review, October 2025
+Type: report
+From: Omar Siddiqui, IT Manager
+Date: 22 October 2025
+Department: IT
+Ref: VL-ITS-2025-0966
+
+Prepared by: Omar Siddiqui
+Period: October 2025
+
+1. Summary
+Deliveries completed: 9,307. On-time rate: 89 percent. Cost per delivery: PKR 583. No major incidents.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 9,307      | 13,381     |
+| On-time rate            | 89%        | 91%        |
+| Cost per delivery (PKR) | 583        | 588        |
+| Customer complaints     | 39         | 8          |
+
+3. Outlook
+No change is expected next month.

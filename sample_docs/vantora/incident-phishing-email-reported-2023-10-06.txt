@@ -1,0 +1,28 @@
+Incident report: Phishing email reported
+Type: incident
+From: Omar Siddiqui, IT Manager
+Date: 6 October 2023
+Department: IT
+Ref: VL-ITS-2023-0449
+
+Incident lead: Omar Siddiqui
+Severity: Low
+
+1. What happened
+Staff received an email claiming to be from the CEO asking for gift cards.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 11:20 | Issue first reported  |
+| 11:45 | Response team engaged |
+| 14:30 | Service restored      |
+
+3. Impact
+9 deliveries were delayed and 5 customers were contacted.
+
+4. Root cause
+No technical failure; social engineering.
+
+5. Follow-up
+Security reminder circulated and mail filtering tightened.

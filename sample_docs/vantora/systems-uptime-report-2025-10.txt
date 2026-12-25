@@ -1,0 +1,23 @@
+Systems uptime report, October 2025
+Type: report
+From: Omar Siddiqui, IT Manager
+Date: 6 October 2025
+Department: IT
+Ref: VL-ITS-2025-0238
+
+Prepared by: Omar Siddiqui
+Period: October 2025
+
+1. Summary
+Deliveries completed: 8,955. On-time rate: 90 percent. Cost per delivery: PKR 531. No major incidents.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 8,955      | 8,304      |
+| On-time rate            | 90%        | 92%        |
+| Cost per delivery (PKR) | 531        | 646        |
+| Customer complaints     | 12         | 11         |
+
+3. Outlook
+No change is expected next month.

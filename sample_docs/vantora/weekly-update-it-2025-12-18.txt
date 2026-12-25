@@ -1,0 +1,31 @@
+Weekly update: IT, week ending 18 December 2025
+Type: weekly update
+From: Omar Siddiqui, IT Manager
+Date: 18 December 2025
+Department: IT
+Ref: VL-ITS-2025-0924
+
+To: Omar Siddiqui <omar.siddiqui@vantora.example>
+Subject: Weekly update: IT, week ending 18 December 2025
+Sent: Thursday 18 December 2025 12:25
+
+Hi all,
+
+Quick update for the week ending 18 December 2025.
+
+This week:
+- Uptime was 99.8 percent. The only outage was a 40 minute VPN issue.
+- Phishing simulation: 3 percent of staff clicked; refresher training is planned.
+
+Next week:
+- Follow up on open vendor invoices
+- Run the monthly review
+
+Blockers: one approval pending.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 227 | omar.siddiqui@vantora.example
+
+This message and any attachments are confidential and intended only for the addressee. If you have received it in error, please notify the sender and delete it.

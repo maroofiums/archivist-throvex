@@ -1,0 +1,28 @@
+Monthly vendor SLA report: Kestrel Cargo, August 2025
+Type: report
+From: Sara Malik, Head of Procurement
+Date: 27 August 2025
+Department: Procurement
+Ref: VL-PRO-2025-0469
+
+Vendor: Kestrel Cargo
+Period: August 2025
+Prepared by: Sara Malik
+
+1. Headline
+On-time delivery for Kestrel Cargo was 94 percent against a 95 percent target. Damage rate was 1.9 percent and average response time to issues was 4 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes           |
+|--------|---------|-----------|-----------------|
+| Week 1 | 92%     | 48        | 1 late customs  |
+| Week 2 | 95%     | 49        | -               |
+| Week 3 | 97%     | 43        | -               |
+| Week 4 | 97%     | 52        | driver shortage |
+
+3. Comments
+Dispatch reports that updates arrive late and usually only after a call.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

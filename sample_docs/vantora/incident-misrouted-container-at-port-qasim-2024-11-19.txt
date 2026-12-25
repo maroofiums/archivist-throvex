@@ -1,0 +1,28 @@
+Incident report: Misrouted container at Port Qasim
+Type: incident
+From: Usman Tariq, Operations Manager
+Date: 19 November 2024
+Department: Operations
+Ref: VL-OPS-2024-0516
+
+Incident lead: Usman Tariq
+Severity: Medium
+
+1. What happened
+A container was sent to the wrong yard.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 12:20 | Issue first reported  |
+| 12:50 | Response team engaged |
+| 13:10 | Service restored      |
+
+3. Impact
+4 deliveries were delayed and 6 customers were contacted.
+
+4. Root cause
+Booking reference typed incorrectly by the vendor.
+
+5. Follow-up
+Dispatch now confirms references with the broker before release.

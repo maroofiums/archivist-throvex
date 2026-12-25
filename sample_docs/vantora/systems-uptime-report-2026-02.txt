@@ -1,0 +1,23 @@
+Systems uptime report, February 2026
+Type: report
+From: Bilal Ahmed, Finance Lead
+Date: 18 February 2026
+Department: Finance
+Ref: VL-FIN-2026-0884
+
+Prepared by: Bilal Ahmed
+Period: February 2026
+
+1. Summary
+Deliveries completed: 14,468. On-time rate: 94 percent. Cost per delivery: PKR 609. One vehicle breakdown caused a two-day delay.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 14,468     | 12,825     |
+| On-time rate            | 94%        | 97%        |
+| Cost per delivery (PKR) | 609        | 545        |
+| Customer complaints     | 32         | 13         |
+
+3. Outlook
+Costs should ease once the fuel contract is renegotiated.

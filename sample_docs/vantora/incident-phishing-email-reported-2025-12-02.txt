@@ -1,0 +1,28 @@
+Incident report: Phishing email reported
+Type: incident
+From: Omar Siddiqui, IT Manager
+Date: 2 December 2025
+Department: IT
+Ref: VL-ITS-2025-0796
+
+Incident lead: Omar Siddiqui
+Severity: High
+
+1. What happened
+Staff received an email claiming to be from the CEO asking for gift cards.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 15:20 | Issue first reported  |
+| 15:35 | Response team engaged |
+| 16:30 | Service restored      |
+
+3. Impact
+8 deliveries were delayed and 0 customers were contacted.
+
+4. Root cause
+No technical failure; social engineering.
+
+5. Follow-up
+Security reminder circulated and mail filtering tightened.

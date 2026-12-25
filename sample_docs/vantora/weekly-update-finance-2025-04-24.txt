@@ -1,0 +1,29 @@
+Weekly update: Finance, week ending 24 April 2025
+Type: weekly update
+From: Bilal Ahmed, Finance Lead
+Date: 24 April 2025
+Department: Finance
+Ref: VL-FIN-2025-0414
+
+To: Bilal Ahmed <bilal.ahmed@vantora.example>
+Subject: Weekly update: Finance, week ending 24 April 2025
+Sent: Thursday 24 April 2025 17:31
+
+Hi team,
+
+Quick update for the week ending 24 April 2025.
+
+This week:
+- Bilal reminded the group that capex requests close on the 20th.
+- Audit prep is on track; two supplier confirmations are still open.
+
+Next week:
+- Meet the audit team
+- Update the shared tracker
+
+Blockers: waiting on a quote.
+
+Regards,
+Bilal Ahmed
+Finance Lead, Vantora Logistics
+Ext. 299 | bilal.ahmed@vantora.example

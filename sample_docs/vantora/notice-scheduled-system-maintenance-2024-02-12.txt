@@ -1,0 +1,21 @@
+Scheduled system maintenance
+Type: email
+From: Omar Siddiqui, IT Manager
+Date: 12 February 2024
+Department: IT
+Ref: VL-ITS-2024-0642
+
+To: All staff <all@vantora.example>
+Subject: Scheduled system maintenance
+Sent: Monday 12 February 2024 12:44
+
+Hi all,
+
+The ERP will be unavailable on 4 March 2024 between 22:00 and 02:00 for maintenance. Please complete any approvals before 18:00.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 225 | omar.siddiqui@vantora.example
+
+This message and any attachments are confidential and intended only for the addressee. If you have received it in error, please notify the sender and delete it.

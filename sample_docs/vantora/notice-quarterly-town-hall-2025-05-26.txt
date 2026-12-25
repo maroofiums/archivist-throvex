@@ -1,0 +1,19 @@
+Quarterly town hall
+Type: email
+From: Nadia Hussain, HR Manager
+Date: 26 May 2025
+Department: HR
+Ref: VL-HRM-2025-0714
+
+To: All staff <all@vantora.example>
+Subject: Quarterly town hall
+Sent: Monday 26 May 2025 12:31
+
+Dear colleagues,
+
+The quarterly town hall is on 11 June 2025 at 15:00 in the main hall. Questions can be sent in advance to HR.
+
+Warm regards,
+Nadia Hussain
+HR Manager, Vantora Logistics
+Ext. 213 | nadia.hussain@vantora.example

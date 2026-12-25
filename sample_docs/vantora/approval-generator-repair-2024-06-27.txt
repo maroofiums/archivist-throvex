@@ -1,0 +1,28 @@
+Emergency purchase request: generator repair
+Type: email
+From: Omar Siddiqui, IT Manager
+Date: 28 June 2024
+Department: IT
+Ref: VL-ITS-2024-0327
+
+To: Omar Siddiqui <omar.siddiqui@vantora.example>
+Subject: RE: Emergency purchase request: generator repair
+Sent: Friday 28 June 2024 13:44
+
+Hi all,
+
+Approved under the Emergency Purchase Policy by Omar Siddiqui; justification will be filed within two working days.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 248 | omar.siddiqui@vantora.example
+
+-----Original Message-----
+From: Omar Siddiqui
+Sent: Thursday 27 June 2024 08:52
+Subject: Emergency purchase request: generator repair
+
+> We need generator repair urgently, estimated at PKR 380,000.
+>
+> The current one failed this morning and trucks are standing. Quote attached (valid 5 days). Cost centre: ITS-191.

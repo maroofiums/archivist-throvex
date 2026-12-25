@@ -1,0 +1,33 @@
+Finance meeting notes, 22 June 2026
+Type: meeting note
+From: Bilal Ahmed, Finance Lead
+Date: 22 June 2026
+Department: Finance
+Ref: VL-FIN-2026-0548
+
+Date: Monday 22 June 2026, 09:30
+Location: Teams
+Present: Bilal Ahmed, Hina Qureshi, Omar Siddiqui, Nadia Hussain
+Apologies: Ayaan Raza
+Minutes: Bilal Ahmed
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Audit prep is on track; two supplier confirmations are still open. Noted for the next meeting.
+
+3. Open issues
+Bilal reminded the group that capex requests close on the 20th. Noted for the next meeting.
+
+4. Planning
+Fuel costs ran above budget again, mainly due to unplanned top-ups. Noted for the next meeting.
+
+Action items
+| Action        | Owner        | Due     |
+|---------------|--------------|---------|
+| Draft the SOP | Hina Qureshi | 13 July |
+| Draft the SOP | Hina Qureshi | 13 July |
+
+AOB: Fire drill planned next month.
+Next meeting: 20 July 2026.

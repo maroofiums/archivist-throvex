@@ -1,0 +1,40 @@
+HR meeting notes, 4 August 2025
+Type: meeting note
+From: Nadia Hussain, HR Manager
+Date: 4 August 2025
+Department: HR
+Ref: VL-HRM-2025-0438
+
+Date: Monday 4 August 2025, 10:00
+Location: Boardroom 2
+Present: Omar Siddiqui, Nadia Hussain, Bilal Ahmed, Sara Malik, Hina Qureshi
+Apologies: Danish Khan
+Minutes: Nadia Hussain
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Leave balances will be reviewed in the next quarter. The group agreed to monitor.
+
+3. Open issues
+Onboarding feedback from the last three hires was positive but asked for more system training. Noted for the next meeting.
+
+4. Planning
+Attrition is at 10 percent annualised, with most exits in Operations. Noted for the next meeting.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Allow two remote days a week for office staff
+Decision owner: Nadia Hussain
+Reason: Exit interviews cited commute time.
+
+Action items
+| Action                   | Owner         | Due       |
+|--------------------------|---------------|-----------|
+| Update the tracker       | Nadia Hussain | 11 August |
+| Send the vendor reminder | Nadia Hussain | 25 August |
+
+AOB: Fire drill planned next month.
+Next meeting: 1 September 2025.

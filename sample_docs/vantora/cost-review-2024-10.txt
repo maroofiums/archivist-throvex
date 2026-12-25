@@ -1,0 +1,23 @@
+Cost review, October 2024
+Type: report
+From: Omar Siddiqui, IT Manager
+Date: 30 October 2024
+Department: IT
+Ref: VL-ITS-2024-0528
+
+Prepared by: Omar Siddiqui
+Period: October 2024
+
+1. Summary
+Deliveries completed: 10,565. On-time rate: 89 percent. Cost per delivery: PKR 581. A power cut stopped the warehouse for 3 hours.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 10,565     | 10,501     |
+| On-time rate            | 89%        | 89%        |
+| Cost per delivery (PKR) | 581        | 566        |
+| Customer complaints     | 28         | 14         |
+
+3. Outlook
+Costs should ease once the fuel contract is renegotiated.

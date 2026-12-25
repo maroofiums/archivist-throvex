@@ -1,0 +1,28 @@
+Incident report: VPN outage for remote staff
+Type: incident
+From: Danish Khan, Systems Engineer
+Date: 2 September 2024
+Department: IT
+Ref: VL-ITS-2024-0437
+
+Incident lead: Danish Khan
+Severity: High
+
+1. What happened
+Remote staff could not connect to the ERP.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 12:15 | Issue first reported  |
+| 12:50 | Response team engaged |
+| 15:10 | Service restored      |
+
+3. Impact
+6 deliveries were delayed and 0 customers were contacted.
+
+4. Root cause
+Expired VPN certificate.
+
+5. Follow-up
+Certificate expiry alerts set 30 days ahead.

@@ -1,0 +1,23 @@
+Cost review, January 2024
+Type: report
+From: Omar Siddiqui, IT Manager
+Date: 15 January 2024
+Department: IT
+Ref: VL-ITS-2024-0763
+
+Prepared by: Omar Siddiqui
+Period: January 2024
+
+1. Summary
+Deliveries completed: 14,117. On-time rate: 94 percent. Cost per delivery: PKR 723. A power cut stopped the warehouse for 3 hours.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 14,117     | 14,532     |
+| On-time rate            | 94%        | 96%        |
+| Cost per delivery (PKR) | 723        | 595        |
+| Customer complaints     | 14         | 24         |
+
+3. Outlook
+No change is expected next month.

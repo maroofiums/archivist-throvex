@@ -1,0 +1,29 @@
+Weekly update: Operations, week ending 1 September 2025
+Type: weekly update
+From: Hina Qureshi, Operations Director
+Date: 1 September 2025
+Department: Operations
+Ref: VL-OPS-2025-0985
+
+To: Hina Qureshi <hina.qureshi@vantora.example>
+Subject: Weekly update: Operations, week ending 1 September 2025
+Sent: Monday 1 September 2025 09:25
+
+All,
+
+Quick update for the week ending 1 September 2025.
+
+This week:
+- Fleet availability stood at 3 percent. Three trucks are waiting for spare parts.
+- Volumes were up about 9 percent on last month, mostly on the Lahore lane.
+
+Next week:
+- Update the shared tracker
+- Run the monthly review
+
+Blockers: waiting on a quote.
+
+Thanks,
+Hina Qureshi
+Operations Director, Vantora Logistics
+Ext. 244 | hina.qureshi@vantora.example

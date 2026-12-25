@@ -1,0 +1,23 @@
+Operations KPI report, February 2024
+Type: report
+From: Omar Siddiqui, IT Manager
+Date: 19 February 2024
+Department: IT
+Ref: VL-ITS-2024-0880
+
+Prepared by: Omar Siddiqui
+Period: February 2024
+
+1. Summary
+Deliveries completed: 11,173. On-time rate: 97 percent. Cost per delivery: PKR 675. A power cut stopped the warehouse for 3 hours.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 11,173     | 10,636     |
+| On-time rate            | 97%        | 96%        |
+| Cost per delivery (PKR) | 675        | 745        |
+| Customer complaints     | 29         | 31         |
+
+3. Outlook
+No change is expected next month.

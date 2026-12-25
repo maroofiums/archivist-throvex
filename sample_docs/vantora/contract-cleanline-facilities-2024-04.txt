@@ -1,0 +1,24 @@
+Service agreement with CleanLine Facilities
+Type: contract
+From: Omar Siddiqui, IT Manager
+Date: 10 April 2024
+Department: IT
+Ref: VL-ITS-2024-0229
+
+Parties: Vantora Logistics (the Company) and CleanLine Facilities (the Supplier)
+Effective date: 10 April 2024
+
+1. Services. The Supplier shall provide the services described in Schedule A in accordance with good industry practice.
+
+2. Term. The agreement runs for 1 year(s) from 10 April 2024 and renews annually unless either party gives 60 days' written notice.
+
+3. Fees. The annual fee is PKR 53 million, invoiced quarterly and payable within 30 days.
+
+4. Service levels. On-time performance below 95 percent in any month entitles the Company to a penalty credit of 2 percent of that month's fee.
+
+5. Termination. Either party may terminate for material breach not remedied within 30 days of notice.
+
+6. Confidentiality. Each party keeps the other's commercial information confidential for three years after the agreement ends.
+
+Approval: Omar Siddiqui with Finance sign-off from Bilal Ahmed. Renewal must be reviewed 60 days before the end date.
+Signed for the Company: Omar Siddiqui, IT Manager

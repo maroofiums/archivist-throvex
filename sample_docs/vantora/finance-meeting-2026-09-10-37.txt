@@ -1,0 +1,40 @@
+Finance meeting notes, 10 September 2026
+Type: meeting note
+From: Bilal Ahmed, Finance Lead
+Date: 10 September 2026
+Department: Finance
+Ref: VL-FIN-2026-0306
+
+Date: Thursday 10 September 2026, 11:00
+Location: Teams
+Present: Omar Siddiqui, Hina Qureshi, Ayaan Raza, Nadia Hussain, Bilal Ahmed
+Minutes: Bilal Ahmed
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Fuel costs ran above budget again, mainly due to unplanned top-ups. The group agreed to monitor.
+
+3. Open issues
+Bilal reminded the group that capex requests close on the 20th. The group agreed to monitor.
+
+4. Planning
+Audit prep is on track; two supplier confirmations are still open. Noted for the next meeting.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Require two quotes for purchases above PKR 250,000
+Decision owner: Bilal Ahmed
+Reason: Better price discipline.
+
+Action items
+| Action                       | Owner         | Due          |
+|------------------------------|---------------|--------------|
+| Send the vendor reminder     | Ayaan Raza    | 17 September |
+| Confirm numbers with Finance | Omar Siddiqui | 24 September |
+| Share the revised plan       | Ayaan Raza    | 24 September |
+
+AOB: Fire drill planned next month.
+Next meeting: 8 October 2026.

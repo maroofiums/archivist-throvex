@@ -1,0 +1,31 @@
+Weekly update: HR, week ending 20 March 2025
+Type: weekly update
+From: Nadia Hussain, HR Manager
+Date: 20 March 2025
+Department: HR
+Ref: VL-HRM-2025-0902
+
+To: Nadia Hussain <nadia.hussain@vantora.example>
+Subject: Weekly update: HR, week ending 20 March 2025
+Sent: Thursday 20 March 2025 10:44
+
+Dear colleagues,
+
+Quick update for the week ending 20 March 2025.
+
+This week:
+- Onboarding feedback from the last three hires was positive but asked for more system training.
+- Attrition is at 11 percent annualised, with most exits in Operations.
+
+Next week:
+- Follow up on open vendor invoices
+- Update the shared tracker
+
+Blockers: one approval pending.
+
+Warm regards,
+Nadia Hussain
+HR Manager, Vantora Logistics
+Ext. 240 | nadia.hussain@vantora.example
+
+This message and any attachments are confidential and intended only for the addressee. If you have received it in error, please notify the sender and delete it.

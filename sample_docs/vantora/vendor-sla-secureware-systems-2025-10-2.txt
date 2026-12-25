@@ -1,0 +1,28 @@
+Monthly vendor SLA report: SecureWare Systems, October 2025
+Type: report
+From: Sara Malik, Head of Procurement
+Date: 16 October 2025
+Department: Procurement
+Ref: VL-PRO-2025-0721
+
+Vendor: SecureWare Systems
+Period: October 2025
+Prepared by: Sara Malik
+
+1. Headline
+On-time delivery for SecureWare Systems was 93 percent against a 95 percent target. Damage rate was 1.9 percent and average response time to issues was 6 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes            |
+|--------|---------|-----------|------------------|
+| Week 1 | 97%     | 62        | 1 late customs   |
+| Week 2 | 93%     | 40        | 1 damaged pallet |
+| Week 3 | 97%     | 48        | -                |
+| Week 4 | 92%     | 58        | -                |
+
+3. Comments
+Communication was good and the account manager joined the weekly call.
+
+4. Recommendation: no action. The vendor meets the target and will be re-scored next month.
+
+Prepared for the monthly vendor review.

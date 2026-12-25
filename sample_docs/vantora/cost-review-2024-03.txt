@@ -1,0 +1,23 @@
+Cost review, March 2024
+Type: report
+From: Bilal Ahmed, Finance Lead
+Date: 29 March 2024
+Department: Finance
+Ref: VL-FIN-2024-0403
+
+Prepared by: Bilal Ahmed
+Period: March 2024
+
+1. Summary
+Deliveries completed: 9,569. On-time rate: 91 percent. Cost per delivery: PKR 709. No major incidents.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 9,569      | 11,966     |
+| On-time rate            | 91%        | 92%        |
+| Cost per delivery (PKR) | 709        | 705        |
+| Customer complaints     | 38         | 23         |
+
+3. Outlook
+We expect volumes to rise ahead of the holiday season.

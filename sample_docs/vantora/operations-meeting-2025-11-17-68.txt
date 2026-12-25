@@ -1,0 +1,40 @@
+Operations meeting notes, 17 November 2025
+Type: meeting note
+From: Hina Qureshi, Operations Director
+Date: 17 November 2025
+Department: Operations
+Ref: VL-OPS-2025-0429
+
+Date: Monday 17 November 2025, 11:00
+Location: Teams
+Present: Omar Siddiqui, Bilal Ahmed, Nadia Hussain, Hina Qureshi
+Minutes: Hina Qureshi
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Two shipments were delayed by port congestion; customers were informed same day. Hina asked for a follow-up next month.
+
+3. Open issues
+Overtime hours are above plan and need a hiring answer. No objections.
+
+4. Planning
+Volumes were up about 11 percent on last month, mostly on the Lahore lane. The group agreed to monitor.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Move fuel purchases to a monthly contract with FleetFuel Co
+Decision owner: Hina Qureshi
+Reason: A fixed price protects against fuel swings.
+
+Action items
+| Action                       | Owner         | Due         |
+|------------------------------|---------------|-------------|
+| Share the revised plan       | Nadia Hussain | 8 December  |
+| Confirm numbers with Finance | Hina Qureshi  | 24 November |
+| Send the vendor reminder     | Hina Qureshi  | 1 December  |
+
+AOB: Fire drill planned next month.
+Next meeting: 15 December 2025.

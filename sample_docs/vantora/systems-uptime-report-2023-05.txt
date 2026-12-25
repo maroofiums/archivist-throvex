@@ -1,0 +1,23 @@
+Systems uptime report, May 2023
+Type: report
+From: Usman Tariq, Operations Manager
+Date: 3 May 2023
+Department: Operations
+Ref: VL-OPS-2023-0167
+
+Prepared by: Usman Tariq
+Period: May 2023
+
+1. Summary
+Deliveries completed: 11,492. On-time rate: 89 percent. Cost per delivery: PKR 645. A power cut stopped the warehouse for 3 hours.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 11,492     | 13,835     |
+| On-time rate            | 89%        | 95%        |
+| Cost per delivery (PKR) | 645        | 538        |
+| Customer complaints     | 10         | 25         |
+
+3. Outlook
+We expect volumes to rise ahead of the holiday season.

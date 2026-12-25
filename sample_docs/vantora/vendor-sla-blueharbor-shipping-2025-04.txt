@@ -1,0 +1,28 @@
+Monthly vendor SLA report: BlueHarbor Shipping, April 2025
+Type: report
+From: Sara Malik, Head of Procurement
+Date: 9 April 2025
+Department: Procurement
+Ref: VL-PRO-2025-0271
+
+Vendor: BlueHarbor Shipping
+Period: April 2025
+Prepared by: Sara Malik
+
+1. Headline
+On-time delivery for BlueHarbor Shipping was 85 percent against a 95 percent target. Damage rate was 1.9 percent and average response time to issues was 6 hours.
+
+2. Weekly breakdown
+| Week   | On-time | Shipments | Notes |
+|--------|---------|-----------|-------|
+| Week 1 | 80%     | 59        | -     |
+| Week 2 | 83%     | 47        | -     |
+| Week 3 | 83%     | 55        | -     |
+| Week 4 | 80%     | 58        | -     |
+
+3. Comments
+Port congestion explains part of the dip; the vendor has shared its mitigation plan.
+
+4. Recommendation: the vendor is below target and should be reviewed under the Vendor Management Policy; a written improvement plan has been requested.
+
+Prepared for the monthly vendor review.

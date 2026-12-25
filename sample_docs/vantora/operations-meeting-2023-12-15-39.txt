@@ -1,0 +1,33 @@
+Operations meeting notes, 15 December 2023
+Type: meeting note
+From: Hina Qureshi, Operations Director
+Date: 15 December 2023
+Department: Operations
+Ref: VL-OPS-2023-0646
+
+Date: Friday 15 December 2023, 11:00
+Location: Teams
+Present: Hina Qureshi, Nadia Hussain, Sara Malik, Mehwish Ali
+Apologies: Usman Tariq, Kamran Shah
+Minutes: Hina Qureshi
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Fleet availability stood at 15 percent. Three trucks are waiting for spare parts. Hina asked for a follow-up next month.
+
+3. Open issues
+Overtime hours are above plan and need a hiring answer. Hina asked for a follow-up next month.
+
+4. Planning
+Volumes were up about 8 percent on last month, mostly on the Lahore lane. The group agreed to monitor.
+
+Action items
+| Action                   | Owner       | Due       |
+|--------------------------|-------------|-----------|
+| Send the vendor reminder | Sara Malik  | 5 January |
+| Update the tracker       | Mehwish Ali | 5 January |
+
+AOB: Fire drill planned next month.
+Next meeting: 12 January 2024.

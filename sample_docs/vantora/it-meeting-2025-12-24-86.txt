@@ -1,0 +1,41 @@
+IT meeting notes, 24 December 2025
+Type: meeting note
+From: Omar Siddiqui, IT Manager
+Date: 24 December 2025
+Department: IT
+Ref: VL-ITS-2025-0556
+
+Date: Wednesday 24 December 2025, 10:00
+Location: Meeting Room 3
+Present: Omar Siddiqui, Hina Qureshi, Nadia Hussain
+Apologies: Omar Siddiqui
+Minutes: Omar Siddiqui
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Warehouse scanners are due for replacement before peak season. Hina asked for a follow-up next month.
+
+3. Open issues
+Uptime was 99.9 percent. The only outage was a 40 minute VPN issue. No objections.
+
+4. Planning
+The ERP tracking module still shows duplicate shipments in rare cases. No objections.
+
+5. Decision
+The group agreed to proceed.
+
+Decision: Replace office laptops older than four years
+Decision owner: Omar Siddiqui
+Reason: Failure rate doubled in the last year.
+
+Action items
+| Action                   | Owner         | Due         |
+|--------------------------|---------------|-------------|
+| Update the tracker       | Hina Qureshi  | 7 January   |
+| Send the vendor reminder | Nadia Hussain | 7 January   |
+| Share the revised plan   | Nadia Hussain | 31 December |
+
+AOB: Fire drill planned next month.
+Next meeting: 21 January 2026.

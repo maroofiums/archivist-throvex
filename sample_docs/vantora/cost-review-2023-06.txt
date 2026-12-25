@@ -1,0 +1,23 @@
+Cost review, June 2023
+Type: report
+From: Kamran Shah, Fleet Supervisor
+Date: 22 June 2023
+Department: Operations
+Ref: VL-OPS-2023-0301
+
+Prepared by: Kamran Shah
+Period: June 2023
+
+1. Summary
+Deliveries completed: 10,491. On-time rate: 90 percent. Cost per delivery: PKR 561. No major incidents.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 10,491     | 10,643     |
+| On-time rate            | 90%        | 91%        |
+| Cost per delivery (PKR) | 561        | 608        |
+| Customer complaints     | 38         | 23         |
+
+3. Outlook
+Costs should ease once the fuel contract is renegotiated.

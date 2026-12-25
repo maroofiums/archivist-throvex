@@ -1,0 +1,28 @@
+Remote Work Policy
+Type: policy
+From: Farah Iqbal, HR Partner
+Date: 14 September 2023
+Department: HR
+Ref: VL-HRM-2023-0698
+
+Owner: Nadia Hussain
+Applies to: all employees
+
+1. Purpose
+This policy sets out the company's rules on remote work.
+
+2. Policy
+2.1 Office-based staff may work remotely up to 2 days per week with manager approval.
+2.2 Warehouse roles are on-site.
+2.3 Remote staff must be reachable during core hours, 10:00 to 16:00.
+
+3. Exceptions
+Exceptions need written approval from the department head and HR.
+
+Version history
+| Version | Date              | Change                 |
+|---------|-------------------|------------------------|
+| v1      | 24 July 2021      | Initial version        |
+| v2      | 14 September 2023 | Reviewed and clarified |
+
+Last reviewed 14 September 2023.

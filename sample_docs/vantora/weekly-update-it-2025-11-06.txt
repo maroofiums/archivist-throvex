@@ -1,0 +1,31 @@
+Weekly update: IT, week ending 6 November 2025
+Type: weekly update
+From: Omar Siddiqui, IT Manager
+Date: 6 November 2025
+Department: IT
+Ref: VL-ITS-2025-0562
+
+To: Omar Siddiqui <omar.siddiqui@vantora.example>
+Subject: Weekly update: IT, week ending 6 November 2025
+Sent: Thursday 6 November 2025 09:00
+
+Hi all,
+
+Quick update for the week ending 6 November 2025.
+
+This week:
+- The ERP tracking module still shows duplicate shipments in rare cases.
+- Warehouse scanners are due for replacement before peak season.
+
+Next week:
+- Meet the audit team
+- Follow up on open vendor invoices
+
+Blockers: none.
+
+Cheers,
+Omar Siddiqui
+IT Manager, Vantora Logistics
+Ext. 209 | omar.siddiqui@vantora.example
+
+This message and any attachments are confidential and intended only for the addressee. If you have received it in error, please notify the sender and delete it.

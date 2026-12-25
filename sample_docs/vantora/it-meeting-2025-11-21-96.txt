@@ -1,0 +1,34 @@
+IT meeting notes, 21 November 2025
+Type: meeting note
+From: Omar Siddiqui, IT Manager
+Date: 21 November 2025
+Department: IT
+Ref: VL-ITS-2025-0212
+
+Date: Friday 21 November 2025, 09:30
+Location: Meeting Room 3
+Present: Omar Siddiqui, Nadia Hussain, Bilal Ahmed
+Apologies: Omar Siddiqui
+Minutes: Omar Siddiqui
+
+1. Minutes of the last meeting
+Approved without changes.
+
+2. Performance update
+Warehouse scanners are due for replacement before peak season. Hina asked for a follow-up next month.
+
+3. Open issues
+The ERP tracking module still shows duplicate shipments in rare cases. Noted for the next meeting.
+
+4. Planning
+Phishing simulation: 8 percent of staff clicked; refresher training is planned. The group agreed to monitor.
+
+Action items
+| Action        | Owner         | Due         |
+|---------------|---------------|-------------|
+| Draft the SOP | Nadia Hussain | 12 December |
+| Draft the SOP | Bilal Ahmed   | 5 December  |
+| Draft the SOP | Nadia Hussain | 5 December  |
+
+AOB: Parking on site is full; HR to review.
+Next meeting: 19 December 2025.

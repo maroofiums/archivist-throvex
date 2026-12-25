@@ -1,0 +1,19 @@
+Office closed for Eid holidays
+Type: email
+From: Farah Iqbal, HR Partner
+Date: 18 January 2023
+Department: HR
+Ref: VL-HRM-2023-0314
+
+To: All staff <all@vantora.example>
+Subject: Office closed for Eid holidays
+Sent: Wednesday 18 January 2023 10:12
+
+Hello everyone,
+
+Please note the office will be closed from 2 February 2023 to 5 February 2023. Warehouse operations continue on a reduced roster; the duty rota is on the shared drive. Wishing everyone a happy Eid.
+
+Thank you,
+Farah Iqbal
+HR Partner, Vantora Logistics
+Ext. 262 | farah.iqbal@vantora.example

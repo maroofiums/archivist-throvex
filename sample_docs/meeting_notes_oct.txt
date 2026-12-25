@@ -1,0 +1,11 @@
+Product meeting notes, 3 October
+Attendees: Hannah Cole, Daniel Reyes, Priya Nair, Tom Becker
+
+Daniel reported that churn fell from 5.1 percent to 4.2 percent after the onboarding redesign shipped in September.
+
+Priya proposed delaying the mobile app launch from November to January so the offline mode can be finished. Tom disagreed, saying competitors launch in December. The group voted 3 to 1 to delay. Tom asked that his objection be recorded.
+
+Action items:
+- Priya to publish the new mobile roadmap by 10 October.
+- Daniel to run a pricing survey with 200 customers before the end of October.
+- Hannah to review Singapore latency numbers and report back in Q1.

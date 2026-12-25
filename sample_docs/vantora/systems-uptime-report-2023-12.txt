@@ -1,0 +1,23 @@
+Systems uptime report, December 2023
+Type: report
+From: Kamran Shah, Fleet Supervisor
+Date: 12 December 2023
+Department: Operations
+Ref: VL-OPS-2023-0715
+
+Prepared by: Kamran Shah
+Period: December 2023
+
+1. Summary
+Deliveries completed: 10,879. On-time rate: 94 percent. Cost per delivery: PKR 600. No major incidents.
+
+2. Key figures
+| Metric                  | This month | Last month |
+|-------------------------|------------|------------|
+| Deliveries completed    | 10,879     | 14,480     |
+| On-time rate            | 94%        | 90%        |
+| Cost per delivery (PKR) | 600        | 583        |
+| Customer complaints     | 22         | 10         |
+
+3. Outlook
+No change is expected next month.

@@ -1,0 +1,28 @@
+Incident report: Truck breakdown on the M-9
+Type: incident
+From: Kamran Shah, Fleet Supervisor
+Date: 26 September 2023
+Department: Operations
+Ref: VL-OPS-2023-0456
+
+Incident lead: Kamran Shah
+Severity: Low
+
+1. What happened
+A long-haul truck lost power near Jamshoro with a full load.
+
+2. Timeline
+| Time  | Event                 |
+|-------|-----------------------|
+| 08:15 | Issue first reported  |
+| 08:45 | Response team engaged |
+| 10:30 | Service restored      |
+
+3. Impact
+9 deliveries were delayed and 3 customers were contacted.
+
+4. Root cause
+Fuel filter blocked by contaminated diesel.
+
+5. Follow-up
+Switch to the monthly FleetFuel contract and add filter checks to the 5,000 km inspection.
