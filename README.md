@@ -1,4 +1,4 @@
-# The Archivist v2 — "Employee leaves, knowledge stays"
+# The Archivist v2 - "Employee leaves, knowledge stays"
 
 FastAPI RAG backend: upload documents, ask questions, get cited answers. By default the language model is a **local GGUF model served through [THROVEX](https://github.com/maroofiums/throvex)** (the request-scheduling layer in front of llama.cpp). A hosted endpoint (Groq, OpenRouter, Ollama) still works through `LLM_BACKEND=openai`.
 
